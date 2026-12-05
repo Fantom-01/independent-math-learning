@@ -1,0 +1,23 @@
+{
+  "chapters": 12,
+  "question_solution_pairs": 313,
+  "indexed_answer_checks": 299,
+  "worked_example_checks": 27,
+  "multiplication_table_entries_checked": 144,
+  "all_checks_passed": true,
+  "not_automated": "Conceptual explanations, counterexample scope, diagram interpretation, and pedagogical completeness require editorial review.",
+  "source_sha256": {
+    "01-whole-numbers.md": "890be7afb06331557fa055aeac42d7d115dc833e79c5fb5f77b62cf2e22e449c",
+    "02-addition-subtraction.md": "d7f32e675e161a1e7d2c543e01e2d67e4333f6c2784ddf1842fab19327376993",
+    "03-multiplication-division.md": "3bf484e8c04daccce2c957969cc289c9fd3ab123e05fea8b5418da3d8b40cb0a",
+    "04-factors-multiples.md": "4625e3c1f24a4f567ef785b8b17043a3b40791b4a26339c0e1230fa01726ea81",
+    "05-fractions.md": "cadab390e4bb9513badc93d222e86cfe7638bc4bfae9354b2fb569bd325b2d93",
+    "06-decimals.md": "8d15bd8563cf27a0fe91f357093cb9310e3252e22efa16684b18f895bc1065d7",
+    "07-negative-numbers.md": "5879aae103af13353f993d075ade7430bf8919af329a830499173cf329f8be28",
+    "08-powers-roots.md": "991e7780f52d174a5453f19377d030dd1341255f923eb4c6ed9447a9875d24cf",
+    "09-ratios-rates.md": "8d058e7035040dbc392681cd26a6a3c2d2fb29b1406edd2160c214dbed46f58d",
+    "10-percentages.md": "cdc752a036c12f38a1c850ec85b7d6d5f1af1808e1d949227e8a35631a613886",
+    "11-measurement-estimation.md": "f9159759e8a5514c41725a915fd8eb81767bce080d4168cdc88038cd9ca8672a",
+    "12-reasoning.md": "d92f25ea5c6b432a9df781f91664fab83ad25ee3ca5dcfffe1b1f9be11eb0ea8"
+  }
+}

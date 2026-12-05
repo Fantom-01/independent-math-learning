@@ -1,0 +1,24 @@
+{
+  "chapters": 12,
+  "question_solution_pairs": 300,
+  "indexed_checks": 300,
+  "distinct_question_labels_checked": 275,
+  "additional_worked_example_checks": 42,
+  "finite_sequence_formula_checks": 384,
+  "all_checks_passed": true,
+  "limits": "These tests verify recorded results, identities, domains, and solution sets; they do not automatically prove every printed sentence or pedagogical choice.",
+  "source_sha256": {
+    "01-letters-expressions.md": "683833555cd2998683e3025e3812f1113a4874f83b50b71c03426d66cd53d606",
+    "02-simplifying.md": "bc5d77cbb186eff53a3e53aa64829345bb10b9a57698db15aa9d92713b982763",
+    "03-linear-equations.md": "e59e79052d29b4d46a2ce40e7569397f8c32b00c818c32460af5636ee593ea8e",
+    "04-formulas-modelling.md": "1d300ae415e9786c7365bca3685c2cab484b651f385018c9abbe2a564ca7d7a2",
+    "05-inequalities.md": "0eb04cd997d51b466859c2f37f2413fc06d0ea332d413d955712461a7d3217ac",
+    "06-indices-roots.md": "fc7d9118b200593e1eac133ac72c11b8c7cc072272ce98e5b34cd34395cecd70",
+    "07-polynomials-factorisation.md": "be322e0d00cb0fe999d0da73df7c172793b6d6ed00db85fb546c33df21f60233",
+    "08-algebraic-fractions.md": "335a03287805db47492b34d6763097d765960fcae38dec3295ecd54ff5927404",
+    "09-simultaneous-equations.md": "ec28c746ad3bd23edf56f993171a404decf55aa8bf66e1c364797c41760ece41",
+    "10-quadratics.md": "0ff331ef928121dd458e4d0ba225f04028f0ea57215f61d7ba2bb4379be4c66e",
+    "11-exponents-logarithms.md": "2a4b6be3d4b7b334e2b5d016bd3359211e2f48ca887c1cc4c93274ab2ad77d4c",
+    "12-sequences-reasoning.md": "8d3c92060ee8b921c9ba2af268aad16fb9c071182fcbad6c13149e8fbee3b72f"
+  }
+}

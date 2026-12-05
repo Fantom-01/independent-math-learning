@@ -1,0 +1,26 @@
+{
+  "chapters": 14,
+  "question_solution_pairs": 350,
+  "indexed_checks": 296,
+  "distinct_labels_checked": 292,
+  "additional_worked_example_checks": 30,
+  "additional_geometric_identity_checks": 15,
+  "all_checks_passed": true,
+  "limits": "Recorded results and domains are recomputed; prose proofs, theorem conditions, model assumptions, and diagram presentation also require editorial review.",
+  "source_sha256": {
+    "01-geometric-reasoning.md": "07462a8af7a3027abbaee50660fd6e9b45c16c292c5c27605fa2ca4e4aa6fd6e",
+    "02-triangles-polygons.md": "c4a30978ca00812ecf2669b49f12b0ab7b0f0590513828ed2ddf4a14212943b6",
+    "03-similarity-pythagoras.md": "2b26f11bf4bcdf8ddb6319d4523cdd0f48b843b122ed0f6b0dba32ee0cf7810f",
+    "04-circles-solids.md": "b12a6ecf6aec2fa1b54dcbe03ef3beb4064862c4ec3e65ccd1480f28b374fad7",
+    "05-right-triangle-trigonometry.md": "c5927ff07e71882a6f0f748c124bb0fd8277087f71294ca551777332a46b33da",
+    "06-coordinates-vectors.md": "e32915157711e7359949ed51bdf430af0467a8db301fded88836bbbe3c801616",
+    "07-straight-lines.md": "01626e8b43ecdf6177c2697d2988f7025440c57c82cffa2269ffcbec841bbb19",
+    "08-functions.md": "8e3d6abaced20cccad563de2f5dcd12e1e707e37bf7c1a945e2dc67d86f47c58",
+    "09-transformations-quadratics.md": "bc0f6840e961cb535bba81158eb48510fa54879ef290054baf3b71ee643dc42c",
+    "10-polynomial-rational-graphs.md": "1febb6e8b7cd0e6b85d728b351ea14ff7c499efa5f6ad3486f085760ec6cb789",
+    "11-exponential-logarithmic-models.md": "66b427c549738a4e86d6c28866d2621aabc0d48acdbc2a54643e61910c48a2da",
+    "12-unit-circle.md": "2bd8a7745f70eccb45b97787f1153df355eac9665830baaf78e2b1e988656093",
+    "13-general-triangles.md": "d70907fcc626b0f4d045397469e0c4a1d2f0c55d381abf9f5f73a7b962eab762",
+    "14-modelling-proof.md": "9f8adfdfac640f5eca6b86ef931e3649ec3e150d4c0d97c8f51d34ffade41f3a"
+  }
+}

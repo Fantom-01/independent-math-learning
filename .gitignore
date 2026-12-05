@@ -1,0 +1,12 @@
+.DS_Store
+**/node_modules/
+**/.venv/
+**/review/
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+# Generated reading HTML embeds machine-local asset URLs. Rebuild it locally.
+foundational-volumes/**/*.html

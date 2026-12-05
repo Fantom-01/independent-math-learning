@@ -1,0 +1,14 @@
+{
+  "name": "algebra-foundations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-book.mjs",
+    "check:math": ".venv/bin/python qc-mathematics.py"
+  },
+  "dependencies": {
+    "katex": "^0.16.22",
+    "markdown-it": "^14.1.0",
+    "playwright-core": "^1.58.0"
+  }
+}
