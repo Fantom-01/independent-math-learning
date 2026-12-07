@@ -1,0 +1,3706 @@
+{
+  "summary": {
+    "volume": "vol-07",
+    "checks": 462,
+    "passed": 462,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "1.R1",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.R2",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.R3",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "excluded point of domain",
+      "tol": null
+    },
+    {
+      "name": "1.G1",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.G1:value",
+      "pass": true,
+      "actual": "9/2",
+      "expected": "9/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.G2:wide",
+      "pass": true,
+      "actual": "20.0",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.G2:narrow",
+      "pass": true,
+      "actual": "21/2",
+      "expected": "21/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.01:a",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.01:b",
+      "pass": true,
+      "actual": "3*a - 1",
+      "expected": "3*a - 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.02",
+      "pass": true,
+      "actual": "Interval(3, oo)",
+      "expected": "Interval(3, oo)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.03",
+      "pass": true,
+      "actual": "5.0",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.04",
+      "pass": true,
+      "actual": "-1/2",
+      "expected": "-1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.05",
+      "pass": true,
+      "actual": "7.0",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.06",
+      "pass": true,
+      "actual": "7.0",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.09",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.10",
+      "pass": true,
+      "actual": "5.0",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.11:learner",
+      "pass": true,
+      "actual": "1.0",
+      "expected": "1",
+      "note": "denominator is the output change, undefined when it is zero",
+      "tol": null
+    },
+    {
+      "name": "1.11:correct",
+      "pass": true,
+      "actual": "5.0",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.12",
+      "pass": true,
+      "actual": "150",
+      "expected": "150",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.13",
+      "pass": true,
+      "actual": "18",
+      "expected": "18",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.14",
+      "pass": true,
+      "actual": "40.0",
+      "expected": "40",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.15",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.16",
+      "pass": true,
+      "actual": "0.3333333333333333",
+      "expected": "1/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.17",
+      "pass": true,
+      "actual": "[3]",
+      "expected": "[3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.18:average",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.18:not-constant",
+      "pass": true,
+      "actual": "-4",
+      "expected": "-4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.19",
+      "pass": true,
+      "actual": "160/3",
+      "expected": "160/3",
+      "note": "160 km / 3 h",
+      "tol": null
+    },
+    {
+      "name": "1.20",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R1",
+      "pass": true,
+      "actual": "7",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R2",
+      "pass": true,
+      "actual": "x**2 - 9",
+      "expected": "x**2 - 9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R3",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.G1",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.G2",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.01",
+      "pass": true,
+      "actual": "7",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.02",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.03",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.04",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.05",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.06",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.07:left",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.07:right",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.08:left",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.08:right",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.09:squeeze",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.10",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.11:left",
+      "pass": true,
+      "actual": "-oo",
+      "expected": "-oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.11:right",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.12",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.13",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.14",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.15",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.16",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.18:delta-identity",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.18:epsilon-0.3",
+      "pass": true,
+      "actual": "3/10",
+      "expected": "3/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.19",
+      "pass": true,
+      "actual": "[3]",
+      "expected": "[3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.20:delta-choice",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R1",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R2",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R3",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G1:limit",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G1:value-undefined",
+      "pass": true,
+      "actual": "{1}",
+      "expected": "{1}",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G2:lo",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G2:hi",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.02",
+      "pass": true,
+      "actual": "[3]",
+      "expected": "[3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.03",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.04",
+      "pass": true,
+      "actual": "[-1]",
+      "expected": "[-1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.07:jump-values",
+      "pass": true,
+      "actual": "[-1, 1]",
+      "expected": "[-1, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.08:touch",
+      "pass": true,
+      "actual": "[1, 0, 1]",
+      "expected": "[1, 0, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.12:lo",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.12:hi",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.13:lo",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.13:hi-sign",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.14:a",
+      "pass": true,
+      "actual": "7/8",
+      "expected": "7/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.14:b",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.14:c",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.15:lo",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.15:hi",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.15:monotone",
+      "pass": true,
+      "actual": "3*x**2 + 1",
+      "expected": "3*x**2 + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16:left",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16:right",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.17",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.19:domain",
+      "pass": true,
+      "actual": "Union(Interval(-oo, -1), Interval(1, oo))",
+      "expected": "Union(Interval(-oo, -1), Interval(1, oo))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.20:lo",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.20:hi",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.20:monotone",
+      "pass": true,
+      "actual": "3*x**2 + 2",
+      "expected": "3*x**2 + 2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.R1",
+      "pass": true,
+      "actual": "h**2 + 4*h + 4",
+      "expected": "h**2 + 4*h + 4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.R2",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.R3",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.G1",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.G2",
+      "pass": true,
+      "actual": "-1/4",
+      "expected": "-1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.01:definition",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.02",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.03",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.04",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.05",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.06",
+      "pass": true,
+      "actual": "1/6",
+      "expected": "1/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.07:continuous",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.07:left-slope",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.07:right-slope",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.10:values",
+      "pass": true,
+      "actual": "[4, 5]",
+      "expected": "[4, 5]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.10:derivatives",
+      "pass": true,
+      "actual": "[4, 4]",
+      "expected": "[4, 4]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.11:left",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.11:right",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.14",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.15",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.16:left",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.16:right",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.17:left",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.17:right",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.18",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.19",
+      "pass": true,
+      "actual": "4*x - 4",
+      "expected": "4*x - 4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.20",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R1",
+      "pass": true,
+      "actual": "5*x**4",
+      "expected": "5*x**4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R2",
+      "pass": true,
+      "actual": "6*x",
+      "expected": "6*x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R3",
+      "pass": true,
+      "actual": "x**2 + 3*x + 2",
+      "expected": "x**2 + 3*x + 2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.G1",
+      "pass": true,
+      "actual": "3*x**2 - 4",
+      "expected": "3*x**2 - 4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.G2",
+      "pass": true,
+      "actual": "x**2 + 2*x*(x + 3) + 1",
+      "expected": "3*x**2 + 6*x + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.01",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.02",
+      "pass": true,
+      "actual": "8*x**7",
+      "expected": "8*x**7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.03",
+      "pass": true,
+      "actual": "12*x**2 - 2",
+      "expected": "12*x**2 - 2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.04",
+      "pass": true,
+      "actual": "x**2 + 3*x + (x - 1)*(2*x + 3)",
+      "expected": "3*x**2 + 4*x - 3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.05",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.06",
+      "pass": true,
+      "actual": "6*(2*x**2 - 1)",
+      "expected": "12*x**2 - 6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.07",
+      "pass": true,
+      "actual": "3*x - 2",
+      "expected": "3*x - 2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.08",
+      "pass": true,
+      "actual": "3/2 - x/2",
+      "expected": "3/2 - x/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.09",
+      "pass": true,
+      "actual": "-2/x**3",
+      "expected": "-2/x**3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.10:correct",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.10:claimed",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.10:counterexample",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.11",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.12",
+      "pass": true,
+      "actual": "15",
+      "expected": "15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.13",
+      "pass": true,
+      "actual": "2*pi*x",
+      "expected": "2*pi*x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.14",
+      "pass": true,
+      "actual": "16",
+      "expected": "16",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.15",
+      "pass": true,
+      "actual": "x*(x + 1) + x*(x + 2) + (x + 1)*(x + 2)",
+      "expected": "3*x**2 + 6*x + 2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.16",
+      "pass": true,
+      "actual": "8/9",
+      "expected": "8/9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.17",
+      "pass": true,
+      "actual": "8*x + 4",
+      "expected": "8*x + 4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.18",
+      "pass": true,
+      "actual": "-1/x**2",
+      "expected": "-1/x**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.19",
+      "pass": true,
+      "actual": "1 - x/4",
+      "expected": "1 - x/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.20:a",
+      "pass": true,
+      "actual": "[1]",
+      "expected": "[1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.20:b",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.20:tangent-point",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.20:tangent-slope",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.R1",
+      "pass": true,
+      "actual": "9*x**2 + 6*x + 1",
+      "expected": "9*x**2 + 6*x + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.R2",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.R3",
+      "pass": true,
+      "actual": "x**3 + 3*x**2 + 3*x + 1",
+      "expected": "x**3 + 3*x**2 + 3*x + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G1",
+      "pass": true,
+      "actual": "10*(2*x + 3)**4",
+      "expected": "10*(2*x + 3)**4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G2",
+      "pass": true,
+      "actual": "x/sqrt(x**2 + 1)",
+      "expected": "x/sqrt(x**2 + 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.01",
+      "pass": true,
+      "actual": "6*x*(x**2 + 1)**2",
+      "expected": "6*x*(x**2 + 1)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.02",
+      "pass": true,
+      "actual": "12*(3*x - 2)**3",
+      "expected": "12*(3*x - 2)**3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.03",
+      "pass": true,
+      "actual": "2/sqrt(4*x + 1)",
+      "expected": "2/sqrt(4*x + 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.04",
+      "pass": true,
+      "actual": "-2*x/(x**2 + 1)**2",
+      "expected": "-2*x/(x**2 + 1)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.05",
+      "pass": true,
+      "actual": "(6*x**2 + 2)*(x**3 + x)",
+      "expected": "(3*x**2 + 1)*(2*x**3 + 2*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.06",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.07",
+      "pass": true,
+      "actual": "-x/sqrt(1 - x**2)",
+      "expected": "-x/sqrt(1 - x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.07:domain",
+      "pass": true,
+      "actual": "Interval.open(-1, 1)",
+      "expected": "Interval.open(-1, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.08",
+      "pass": true,
+      "actual": "(6*x + 6)*(x**2 + 2*x + 1)**2",
+      "expected": "6*(x + 1)**5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.09",
+      "pass": true,
+      "actual": "20*pi",
+      "expected": "20*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.10",
+      "pass": true,
+      "actual": "8*x + 4",
+      "expected": "8*x + 4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.11",
+      "pass": true,
+      "actual": "3/(2*sqrt(3*x + 1))",
+      "expected": "3/(2*sqrt(3*x + 1))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.12",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.13",
+      "pass": true,
+      "actual": "10",
+      "expected": "10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.14",
+      "pass": true,
+      "actual": "-12*(1 - 2*x)**5",
+      "expected": "-12*(1 - 2*x)**5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.15",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.16",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.17",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.18:domain",
+      "pass": true,
+      "actual": "Union(Interval.Ropen(0, 1), Interval.open(1, oo))",
+      "expected": "Union(Interval.Ropen(0, 1), Interval.open(1, oo))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.19",
+      "pass": true,
+      "actual": "18*pi",
+      "expected": "18*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.20:linear-inner",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.R1",
+      "pass": true,
+      "actual": "-exp(a)*exp(b) + exp(a + b)",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.R2",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.R3",
+      "pass": true,
+      "actual": "2*x",
+      "expected": "2*x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G1",
+      "pass": true,
+      "actual": "3*exp(3*x)",
+      "expected": "3*exp(3*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G2",
+      "pass": true,
+      "actual": "1/x",
+      "expected": "1/x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.01",
+      "pass": true,
+      "actual": "exp(x)",
+      "expected": "exp(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.02",
+      "pass": true,
+      "actual": "5*exp(5*x)",
+      "expected": "5*exp(5*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.03",
+      "pass": true,
+      "actual": "-exp(-x)",
+      "expected": "-exp(-x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.04",
+      "pass": true,
+      "actual": "1/x",
+      "expected": "1/x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.05",
+      "pass": true,
+      "actual": "1/x",
+      "expected": "1/x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.06",
+      "pass": true,
+      "actual": "2**x*log(2)",
+      "expected": "2**x*log(2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.07",
+      "pass": true,
+      "actual": "x*exp(x) + exp(x)",
+      "expected": "(x + 1)*exp(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.08",
+      "pass": true,
+      "actual": "2*x*exp(x**2)",
+      "expected": "2*x*exp(x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.09",
+      "pass": true,
+      "actual": "2*x/(x**2 + 1)",
+      "expected": "2*x/(x**2 + 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.10",
+      "pass": true,
+      "actual": "2*exp(2*x)",
+      "expected": "2*exp(2*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.11:counterexample",
+      "pass": true,
+      "actual": "0.693147180559945",
+      "expected": "0.693147180559945",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.11:product-law",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.12",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.13:k",
+      "pass": true,
+      "actual": "log(2**(1/5))",
+      "expected": "log(2)/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.13:relative-rate",
+      "pass": true,
+      "actual": "-log(2)/5",
+      "expected": "-log(2)/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.14",
+      "pass": true,
+      "actual": "(x**2*exp(x) + 2*x*exp(x))*exp(-x)/x**2",
+      "expected": "1 + 2/x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.15",
+      "pass": true,
+      "actual": "x + 1",
+      "expected": "x + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.16",
+      "pass": true,
+      "actual": "-exp(1/x)/x**2",
+      "expected": "-exp(1/x)/x**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.17",
+      "pass": true,
+      "actual": "1/(x*log(x))",
+      "expected": "1/(x*log(x))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.18:estimate",
+      "pass": true,
+      "actual": "101/100",
+      "expected": "101/100",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.18:error-sign",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.18:error-order",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.19:limit",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.20",
+      "pass": true,
+      "actual": "[7]",
+      "expected": "[7]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R1",
+      "pass": true,
+      "actual": "[0, 1]",
+      "expected": "[0, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R2",
+      "pass": true,
+      "actual": "pi/3",
+      "expected": "pi/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R3",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.G1",
+      "pass": true,
+      "actual": "3*cos(3*x)",
+      "expected": "3*cos(3*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.G2",
+      "pass": true,
+      "actual": "tan(x)**2 + 1",
+      "expected": "sec(x)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.01",
+      "pass": true,
+      "actual": "cos(x)",
+      "expected": "cos(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.02",
+      "pass": true,
+      "actual": "-sin(x)",
+      "expected": "-sin(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.03",
+      "pass": true,
+      "actual": "2*cos(2*x)",
+      "expected": "2*cos(2*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.04",
+      "pass": true,
+      "actual": "-2*x*sin(x**2)",
+      "expected": "-2*x*sin(x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.05",
+      "pass": true,
+      "actual": "3*tan(3*x)**2 + 3",
+      "expected": "3*sec(3*x)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.06",
+      "pass": true,
+      "actual": "x*cos(x) + sin(x)",
+      "expected": "x*cos(x) + sin(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.07",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.08",
+      "pass": true,
+      "actual": "tan(x)*sec(x)",
+      "expected": "tan(x)*sec(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.09",
+      "pass": true,
+      "actual": "1/(x**2 + 1)",
+      "expected": "1/(x**2 + 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.10:degrees",
+      "pass": true,
+      "actual": "pi*cos(pi*x/180)/180",
+      "expected": "pi*cos(pi*x/180)/180",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.11",
+      "pass": true,
+      "actual": "2*sin(x)*cos(x)",
+      "expected": "sin(2*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.12",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.13",
+      "pass": true,
+      "actual": "sqrt(g)/(10*sqrt(L))",
+      "expected": "sqrt(g)/(10*sqrt(L))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.14",
+      "pass": true,
+      "actual": "4*pi/5",
+      "expected": "4*pi/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.15",
+      "pass": true,
+      "actual": "x",
+      "expected": "x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.16",
+      "pass": true,
+      "actual": "tan(x)**2 + 1",
+      "expected": "sec(x)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.17",
+      "pass": true,
+      "actual": "1/(2*sqrt(1 - x**2/4))",
+      "expected": "1/sqrt(4 - x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.17:domain",
+      "pass": true,
+      "actual": "Interval.open(-2, 2)",
+      "expected": "Interval.open(-2, 2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.18",
+      "pass": true,
+      "actual": "cos(sqrt(x))/(2*sqrt(x))",
+      "expected": "cos(sqrt(x))/(2*sqrt(x))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.19:bound-value",
+      "pass": true,
+      "actual": "1/48000",
+      "expected": "1/48000",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.19:within-bound",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.19:actual-error",
+      "pass": true,
+      "actual": "2.08307293216712e-5",
+      "expected": "2.08307e-05",
+      "note": "solution prints about 2.07e-5",
+      "tol": 1e-09
+    },
+    {
+      "name": "8.20:identity",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.R1",
+      "pass": true,
+      "actual": "[-3, 3]",
+      "expected": "[-3, 3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.R2",
+      "pass": true,
+      "actual": "[y/2 - 3/2]",
+      "expected": "[y/2 - 3/2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.R3",
+      "pass": true,
+      "actual": "3*x**2",
+      "expected": "3*x**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.G1",
+      "pass": true,
+      "actual": "[-x/y]",
+      "expected": "[-x/y]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.G2",
+      "pass": true,
+      "actual": "1/12",
+      "expected": "1/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.01",
+      "pass": true,
+      "actual": "[-x/y]",
+      "expected": "[-x/y]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.02",
+      "pass": true,
+      "actual": "[-y/x]",
+      "expected": "[-y/x]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.03",
+      "pass": true,
+      "actual": "[(-2*x - y)/(x + 2*y)]",
+      "expected": "[(-2*x - y)/(x + 2*y)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.04",
+      "pass": true,
+      "actual": "[3*x**2/(2*y)]",
+      "expected": "[3*x**2/(2*y)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.05",
+      "pass": true,
+      "actual": "1/5",
+      "expected": "1/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.06",
+      "pass": true,
+      "actual": "1/12",
+      "expected": "1/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.07",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.08",
+      "pass": true,
+      "actual": "x**x*(log(x) + 1)",
+      "expected": "x**x*(log(x) + 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.09",
+      "pass": true,
+      "actual": "x**2*exp(x) + 2*x*exp(x)",
+      "expected": "x*(x + 2)*exp(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.10",
+      "pass": true,
+      "actual": "[-x/y]",
+      "expected": "[-x/y]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.11",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.12",
+      "pass": true,
+      "actual": "25/4 - 3*x/4",
+      "expected": "25/4 - 3*x/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.13",
+      "pass": true,
+      "actual": "6 - 5*x/2",
+      "expected": "6 - 5*x/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.14",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.15",
+      "pass": true,
+      "actual": "[1/(3*y**2 + 1)]",
+      "expected": "[1/(3*y**2 + 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.16",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.17",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.18",
+      "pass": true,
+      "actual": "1/sqrt(1 - x**2)",
+      "expected": "1/sqrt(1 - x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.19",
+      "pass": true,
+      "actual": "-1/4",
+      "expected": "-1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.20:cube-slope",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.20:inverse-slope-fails",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R1",
+      "pass": true,
+      "actual": "[-1, 1]",
+      "expected": "[-1, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R2",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R3",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G1:critical",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G1:value",
+      "pass": true,
+      "actual": "-4",
+      "expected": "-4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G1:second",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G2",
+      "pass": true,
+      "actual": "[1]",
+      "expected": "[1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.01",
+      "pass": true,
+      "actual": "[-1, 1]",
+      "expected": "[-1, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.02",
+      "pass": true,
+      "actual": "Interval.open(2, oo)",
+      "expected": "Interval.open(2, oo)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.03",
+      "pass": true,
+      "actual": "EmptySet",
+      "expected": "EmptySet",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.04:max",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.04:min",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.04:max-sign",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.04:min-sign",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.05",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.06",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.06:sign-change",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.07:second",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.07:actually-min",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.08:candidates",
+      "pass": true,
+      "actual": "[-2*sqrt(3)/3, 2*sqrt(3)/3]",
+      "expected": "[-2*sqrt(3)/3, 2*sqrt(3)/3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.08:inside",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.09",
+      "pass": true,
+      "actual": "[0]",
+      "expected": "[0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.10:not-max",
+      "pass": true,
+      "actual": "[True, False]",
+      "expected": "[True, False]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.11:flat-point",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.11:still-increasing",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.12:critical",
+      "pass": true,
+      "actual": "[5]",
+      "expected": "[5]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.12:value",
+      "pass": true,
+      "actual": "25",
+      "expected": "25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.13",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.14:mvt-velocity",
+      "pass": true,
+      "actual": "60",
+      "expected": "60",
+      "note": "MVT guarantees velocity, not speed",
+      "tol": null
+    },
+    {
+      "name": "10.15:values",
+      "pass": true,
+      "actual": "[-2, 2, -2, 2]",
+      "expected": "[-2, 2, -2, 2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.16:derivative",
+      "pass": true,
+      "actual": "3*x**2 + 3",
+      "expected": "3*x**2 + 3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.17:zero-derivative",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.18:shape",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.18:second-sign",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.19:a",
+      "pass": true,
+      "actual": "[-3]",
+      "expected": "[-3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.19:b",
+      "pass": true,
+      "actual": "[-9]",
+      "expected": "[-9]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.19:first",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.19:second",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R1:x",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R1:y",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R2",
+      "pass": true,
+      "actual": "3*x*(x - 4)",
+      "expected": "3*x*(x - 4)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R3",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.G1:critical",
+      "pass": true,
+      "actual": "[5]",
+      "expected": "[5]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.G1:value",
+      "pass": true,
+      "actual": "25",
+      "expected": "25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.G2",
+      "pass": true,
+      "actual": "-0.75",
+      "expected": "-3/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.01",
+      "pass": true,
+      "actual": "-4",
+      "expected": "-4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.01:second",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.02",
+      "pass": true,
+      "actual": "16",
+      "expected": "16",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.02:second",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.03:values",
+      "pass": true,
+      "actual": "[-2, 2, -2, 2]",
+      "expected": "[-2, 2, -2, 2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.04:critical",
+      "pass": true,
+      "actual": "[5]",
+      "expected": "[5]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.04:value",
+      "pass": true,
+      "actual": "25",
+      "expected": "25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.05:critical",
+      "pass": true,
+      "actual": "[5]",
+      "expected": "[5]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.05:value",
+      "pass": true,
+      "actual": "25",
+      "expected": "25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.06:critical-in-domain",
+      "pass": true,
+      "actual": "[2]",
+      "expected": "[2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.06:value",
+      "pass": true,
+      "actual": "128",
+      "expected": "128",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.07:critical",
+      "pass": true,
+      "actual": "[25]",
+      "expected": "[25]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.07:value",
+      "pass": true,
+      "actual": "1250",
+      "expected": "1250",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.08:critical",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.08:height",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.09",
+      "pass": true,
+      "actual": "12*pi",
+      "expected": "12*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.10:no-critical",
+      "pass": true,
+      "actual": "[]",
+      "expected": "[]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.10:endpoint-max",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.11:endpoints",
+      "pass": true,
+      "actual": "[8, 0, 8]",
+      "expected": "[8, 0, 8]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.12",
+      "pass": true,
+      "actual": "[2/pi]",
+      "expected": "[2/pi]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.13",
+      "pass": true,
+      "actual": "-1.5",
+      "expected": "-3/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.14:shadow-length",
+      "pass": true,
+      "actual": "[x]",
+      "expected": "[x]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.15:critical-positive",
+      "pass": true,
+      "actual": "[10]",
+      "expected": "[10]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.15:value",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.16:critical",
+      "pass": true,
+      "actual": "[-1]",
+      "expected": "[-1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.16:point",
+      "pass": true,
+      "actual": "[-1, 1]",
+      "expected": "[-1, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.17:critical",
+      "pass": true,
+      "actual": "[25]",
+      "expected": "[25]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.17:value",
+      "pass": true,
+      "actual": "1250",
+      "expected": "1250",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.18:critical",
+      "pass": true,
+      "actual": "[4]",
+      "expected": "[4]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.18:value",
+      "pass": true,
+      "actual": "48",
+      "expected": "48",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.19",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.20:critical",
+      "pass": true,
+      "actual": "[p/4]",
+      "expected": "[p/4]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.R1",
+      "pass": true,
+      "actual": "10",
+      "expected": "10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.R2",
+      "pass": true,
+      "actual": "14",
+      "expected": "14",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.R3",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.G1",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.G2",
+      "pass": true,
+      "actual": "5/8",
+      "expected": "5/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.01",
+      "pass": true,
+      "actual": "15",
+      "expected": "15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.02",
+      "pass": true,
+      "actual": "24",
+      "expected": "24",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.03",
+      "pass": true,
+      "actual": "5/8",
+      "expected": "5/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.04",
+      "pass": true,
+      "actual": "3/8",
+      "expected": "3/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.05",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.06",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.07",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.08",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.09",
+      "pass": true,
+      "actual": "m",
+      "expected": "m",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.12:exact",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.12:right-sum",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.13:displacement",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.13:distance",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.14:right-sum",
+      "pass": true,
+      "actual": "22",
+      "expected": "22",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.14:exact",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.16:formula",
+      "pass": true,
+      "actual": "(N + 1)/(2*N)",
+      "expected": "(N + 1)/(2*N)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.16:limit",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.17:limit",
+      "pass": true,
+      "actual": "1/3",
+      "expected": "1/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.18",
+      "pass": true,
+      "actual": "22",
+      "expected": "22",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.20",
+      "pass": true,
+      "actual": "c*(-a + b)",
+      "expected": "c*(-a + b)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.R1",
+      "pass": true,
+      "actual": "x**2",
+      "expected": "x**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.R2",
+      "pass": true,
+      "actual": "x**2",
+      "expected": "x**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.R3",
+      "pass": true,
+      "actual": "8/3",
+      "expected": "8/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.G1",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.G2",
+      "pass": true,
+      "actual": "x**2 + 1",
+      "expected": "x**2 + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.01",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.02",
+      "pass": true,
+      "actual": "8/3",
+      "expected": "8/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.03",
+      "pass": true,
+      "actual": "log(2)",
+      "expected": "log(2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.04",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.05",
+      "pass": true,
+      "actual": "-1 + E",
+      "expected": "-1 + E",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.06",
+      "pass": true,
+      "actual": "14/3",
+      "expected": "14/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.07",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.08",
+      "pass": true,
+      "actual": "1/x",
+      "expected": "1/x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.09",
+      "pass": true,
+      "actual": "2*x*sin(x**2)",
+      "expected": "2*x*sin(x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.10:left",
+      "pass": true,
+      "actual": "1/3",
+      "expected": "1/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.10:right",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.12",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.13",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.14:signed",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.14:area",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.15",
+      "pass": true,
+      "actual": "21/2",
+      "expected": "21/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.16",
+      "pass": true,
+      "actual": "-x**2/(2*sqrt(x**2 + 1)) - sqrt(x**2 + 1)/2 - 1/(2*sqrt(x**2 + 1))",
+      "expected": "-sqrt(x**2 + 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.17",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.18",
+      "pass": true,
+      "actual": "128",
+      "expected": "128",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.19:sign-jump",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.19:integral-of-derivative",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.R1",
+      "pass": true,
+      "actual": "6*x*(x**2 + 1)**2",
+      "expected": "6*x*(x**2 + 1)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.R2",
+      "pass": true,
+      "actual": "1/x",
+      "expected": "1/x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.R3",
+      "pass": true,
+      "actual": "x*cos(x) + sin(x)",
+      "expected": "x*cos(x) + sin(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:derivative",
+      "pass": true,
+      "actual": "2*x*exp(x**2)",
+      "expected": "2*x*exp(x**2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G2:derivative",
+      "pass": true,
+      "actual": "x*cos(x)",
+      "expected": "x*cos(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.01:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.02:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.03:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.07:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.08:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.09:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.13:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.15:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.16:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.17:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.18:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.19:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.20:differentiate-back",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.04:positive",
+      "pass": true,
+      "actual": "1/(x + 2)",
+      "expected": "1/(x + 2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.04:negative",
+      "pass": true,
+      "actual": "-1/3",
+      "expected": "-1/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.05",
+      "pass": true,
+      "actual": "15/8",
+      "expected": "15/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.06",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.10",
+      "pass": true,
+      "actual": "exp(2*x)",
+      "expected": "exp(2*x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.11:negative",
+      "pass": true,
+      "actual": "-1/2",
+      "expected": "-1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.12",
+      "pass": true,
+      "actual": "1/3",
+      "expected": "1/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.14",
+      "pass": true,
+      "actual": "-1/2 + E/2",
+      "expected": "-1/2 + E/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.R1",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.R2",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.R3",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.G1",
+      "pass": true,
+      "actual": "3.0",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.G2",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.01",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.02",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.03",
+      "pass": true,
+      "actual": "11/4",
+      "expected": "11/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.04",
+      "pass": true,
+      "actual": "8/3",
+      "expected": "8/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.05",
+      "pass": true,
+      "actual": "10/9",
+      "expected": "10/9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.06",
+      "pass": true,
+      "actual": "16/15",
+      "expected": "16/15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.07:bound",
+      "pass": true,
+      "actual": "0.08333333333333333",
+      "expected": "1/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.07:actual",
+      "pass": true,
+      "actual": "1/12",
+      "expected": "1/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.08:simpson-cubic",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.08:exact",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.09",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.12",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.13",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.14:truncated",
+      "pass": true,
+      "actual": "log(log(R)/log(2))",
+      "expected": "log(log(R)) - log(log(2))",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.14:diverges",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.15",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.16",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.17",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.18:value",
+      "pass": true,
+      "actual": "pi/4",
+      "expected": "pi/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.18:bound",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.19:trapezoid",
+      "pass": true,
+      "actual": "exp(-1)/8 + 1/8 + exp(-9/16)/4 + exp(-1/4)/4 + exp(-1/16)/4",
+      "expected": "0.7429840978",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.19:bound",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.19:within-bound",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.20",
+      "pass": true,
+      "actual": "13",
+      "expected": "13",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.R1",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.R2",
+      "pass": true,
+      "actual": "cos(x)",
+      "expected": "cos(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.R3",
+      "pass": true,
+      "actual": "120",
+      "expected": "120",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.G1",
+      "pass": true,
+      "actual": "9/2",
+      "expected": "9/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.G2",
+      "pass": true,
+      "actual": "221/200",
+      "expected": "221/200",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.01",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.02",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.03",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.04",
+      "pass": true,
+      "actual": "10/3",
+      "expected": "10/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.05",
+      "pass": true,
+      "actual": "pi**2/6",
+      "expected": "pi**2/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.06",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.07:ratio",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.08",
+      "pass": true,
+      "actual": "log(2)",
+      "expected": "log(2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.08:absolute-diverges",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.09",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.12:T3",
+      "pass": true,
+      "actual": "458/375",
+      "expected": "458/375",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.12:value",
+      "pass": true,
+      "actual": "1.22133333333333",
+      "expected": "1.2213333333",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "16.12:bound",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.13:T3",
+      "pass": true,
+      "actual": "149/750",
+      "expected": "149/750",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.13:bound",
+      "pass": true,
+      "actual": "1/375000",
+      "expected": "1/375000",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.14",
+      "pass": true,
+      "actual": "[1, 0, -1, 0, 1]",
+      "expected": "[1, 0, -1, 0, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.15:inside",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.15:at-1",
+      "pass": true,
+      "actual": "oo",
+      "expected": "oo",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.16",
+      "pass": true,
+      "actual": "x**3/3 - x**2/2 + x",
+      "expected": "x**3/3 - x**2/2 + x",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.17",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.18:ratio",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.19:fifth-derivative",
+      "pass": true,
+      "actual": "cos(x)",
+      "expected": "cos(x)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.20",
+      "pass": true,
+      "actual": "pi**2/6",
+      "expected": "pi**2/6",
+      "note": "",
+      "tol": null
+    }
+  ]
+}

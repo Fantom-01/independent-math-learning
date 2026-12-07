@@ -1,0 +1,5386 @@
+{
+  "summary": {
+    "volume": "vol-06",
+    "checks": 672,
+    "passed": 672,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "1.R3",
+      "pass": true,
+      "actual": "7",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.15",
+      "pass": true,
+      "actual": "19/4",
+      "expected": "19/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.16",
+      "pass": true,
+      "actual": "4.00000000000000",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R1",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R2",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.G1:freq",
+      "pass": true,
+      "actual": "[1, 2, 3, 1]",
+      "expected": "[1, 2, 3, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.G2:bins",
+      "pass": true,
+      "actual": "[5, 5, 4, 2, 1]",
+      "expected": "[5, 5, 4, 2, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.01",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.02",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.03",
+      "pass": true,
+      "actual": "15",
+      "expected": "15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.04",
+      "pass": true,
+      "actual": "10",
+      "expected": "10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.16",
+      "pass": true,
+      "actual": "[12, 14, 20, 23, 23, 27, 31, 35]",
+      "expected": "[12, 14, 20, 23, 23, 27, 31, 35]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.17",
+      "pass": true,
+      "actual": "11/10",
+      "expected": "11/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.18",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.13:corr",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R1",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R2",
+      "pass": true,
+      "actual": "5.50000000000000",
+      "expected": "11/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R3",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G1:mean",
+      "pass": true,
+      "actual": "13/3",
+      "expected": "13/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G1:median",
+      "pass": true,
+      "actual": "4.00000000000000",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G1:sd",
+      "pass": true,
+      "actual": "2*sqrt(6)/3",
+      "expected": "2*sqrt(6)/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G2:q1",
+      "pass": true,
+      "actual": "2.50000000000000",
+      "expected": "5/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G2:median",
+      "pass": true,
+      "actual": "4.50000000000000",
+      "expected": "9/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G2:q3",
+      "pass": true,
+      "actual": "6.50000000000000",
+      "expected": "13/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G2:iqr",
+      "pass": true,
+      "actual": "4.00000000000000",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.01",
+      "pass": true,
+      "actual": "7",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.02",
+      "pass": true,
+      "actual": "26/9",
+      "expected": "26/9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.03",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.04",
+      "pass": true,
+      "actual": "15.0000000000000",
+      "expected": "15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.05",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.06:q1",
+      "pass": true,
+      "actual": "4.00000000000000",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.06:q3",
+      "pass": true,
+      "actual": "9.50000000000000",
+      "expected": "19/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.07",
+      "pass": true,
+      "actual": "5.50000000000000",
+      "expected": "11/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.08",
+      "pass": true,
+      "actual": "[2, 4.00000000000000, 6.00000000000000, 9.50000000000000, 12]",
+      "expected": "[2, 4, 6, 19/2, 12]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.09:lower-fence",
+      "pass": true,
+      "actual": "-4.25000000000000",
+      "expected": "-17/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.09:upper-fence",
+      "pass": true,
+      "actual": "17.7500000000000",
+      "expected": "71/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.09:outlier",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.10",
+      "pass": true,
+      "actual": "5/3",
+      "expected": "5/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.11",
+      "pass": true,
+      "actual": "5/4",
+      "expected": "5/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.12:wrong",
+      "pass": true,
+      "actual": "2*sqrt(5)/3",
+      "expected": "2*sqrt(5)/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.12:right",
+      "pass": true,
+      "actual": "2*sqrt(6)/3",
+      "expected": "2*sqrt(6)/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.12:not-equal",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.15",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16:cv-a",
+      "pass": true,
+      "actual": "1/10",
+      "expected": "1/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16:cv-b",
+      "pass": true,
+      "actual": "2/25",
+      "expected": "2/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16:greater",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.R1",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.R2",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.R3",
+      "pass": true,
+      "actual": "7/10",
+      "expected": "7/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.G1",
+      "pass": true,
+      "actual": "1/6",
+      "expected": "1/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.G2",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.01",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.02",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.03",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.04",
+      "pass": true,
+      "actual": "35",
+      "expected": "35",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.05",
+      "pass": true,
+      "actual": "5/14",
+      "expected": "5/14",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.06",
+      "pass": true,
+      "actual": "25/64",
+      "expected": "25/64",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.07",
+      "pass": true,
+      "actual": "3/4",
+      "expected": "3/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.08",
+      "pass": true,
+      "actual": "24/25",
+      "expected": "24/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.09",
+      "pass": true,
+      "actual": "7/10",
+      "expected": "7/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.10",
+      "pass": true,
+      "actual": "7/10",
+      "expected": "7/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.11",
+      "pass": true,
+      "actual": "13/20",
+      "expected": "13/20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.12:sum",
+      "pass": true,
+      "actual": "11/10",
+      "expected": "11/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.12:fix",
+      "pass": true,
+      "actual": "1/10",
+      "expected": "1/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.13",
+      "pass": true,
+      "actual": "3/5",
+      "expected": "3/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.14:odds",
+      "pass": true,
+      "actual": "[3, 7]",
+      "expected": "[3, 7]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.15:all-different",
+      "pass": true,
+      "actual": "0.9917958341152187",
+      "expected": "0.9918",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "4.15:match",
+      "pass": true,
+      "actual": "0.008204165884781385",
+      "expected": "0.0082",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "4.16",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.17",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.18",
+      "pass": true,
+      "actual": "15/56",
+      "expected": "15/56",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.19",
+      "pass": true,
+      "actual": "271/1000",
+      "expected": "271/1000",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.20:total",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.20:P6",
+      "pass": true,
+      "actual": "2/7",
+      "expected": "2/7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R1",
+      "pass": true,
+      "actual": "2/5",
+      "expected": "2/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R2",
+      "pass": true,
+      "actual": "3/25",
+      "expected": "3/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R3",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.G1",
+      "pass": true,
+      "actual": "7/12",
+      "expected": "7/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.G2",
+      "pass": true,
+      "actual": "1/6",
+      "expected": "1/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.01",
+      "pass": true,
+      "actual": "7/12",
+      "expected": "7/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.02",
+      "pass": true,
+      "actual": "3/10",
+      "expected": "3/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.03",
+      "pass": true,
+      "actual": "4/125",
+      "expected": "4/125",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.04",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.05:exclusive",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.05:independent",
+      "pass": true,
+      "actual": "3/25",
+      "expected": "3/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.05:both-impossible",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.06",
+      "pass": true,
+      "actual": "1/3",
+      "expected": "1/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.07",
+      "pass": true,
+      "actual": "9/13",
+      "expected": "9/13",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.08",
+      "pass": true,
+      "actual": "21/50",
+      "expected": "21/50",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.09:conditional",
+      "pass": true,
+      "actual": "4/7",
+      "expected": "4/7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.09:marginal",
+      "pass": true,
+      "actual": "5/8",
+      "expected": "5/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.09:differ",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.10",
+      "pass": true,
+      "actual": "5/28",
+      "expected": "5/28",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.11",
+      "pass": true,
+      "actual": "3/8",
+      "expected": "3/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.12",
+      "pass": true,
+      "actual": "9/58",
+      "expected": "9/58",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.13",
+      "pass": true,
+      "actual": "1/6",
+      "expected": "1/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.16:pairwise",
+      "pass": true,
+      "actual": "[1/4, 1/4, 1/4]",
+      "expected": "[1/4, 1/4, 1/4]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.16:triple",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.16:product",
+      "pass": true,
+      "actual": "1/8",
+      "expected": "1/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.16:not-mutual",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.17",
+      "pass": true,
+      "actual": "2/3",
+      "expected": "2/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.18",
+      "pass": true,
+      "actual": "2/3",
+      "expected": "2/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.19:without-replacement",
+      "pass": true,
+      "actual": "5/8",
+      "expected": "5/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.R1",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.R2",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.R3",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G1:mean",
+      "pass": true,
+      "actual": "11/10",
+      "expected": "11/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G1:var",
+      "pass": true,
+      "actual": "49/100",
+      "expected": "49/100",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G1:sd",
+      "pass": true,
+      "actual": "7/10",
+      "expected": "7/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G2:mean",
+      "pass": true,
+      "actual": "53/10",
+      "expected": "53/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.G2:sd",
+      "pass": true,
+      "actual": "21/10",
+      "expected": "21/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.01",
+      "pass": true,
+      "actual": "7/2",
+      "expected": "7/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.02",
+      "pass": true,
+      "actual": "33/8",
+      "expected": "33/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.03:var",
+      "pass": true,
+      "actual": "35/12",
+      "expected": "35/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.03:sd",
+      "pass": true,
+      "actual": "sqrt(105)/6",
+      "expected": "sqrt(105)/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.04",
+      "pass": true,
+      "actual": "11",
+      "expected": "11",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.05",
+      "pass": true,
+      "actual": "36",
+      "expected": "36",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.06",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.07",
+      "pass": true,
+      "actual": "13",
+      "expected": "13",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.08",
+      "pass": true,
+      "actual": "13",
+      "expected": "13",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.09",
+      "pass": true,
+      "actual": "17",
+      "expected": "17",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.10",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.11",
+      "pass": true,
+      "actual": "1/5",
+      "expected": "1/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.12",
+      "pass": true,
+      "actual": "7",
+      "expected": "7",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.13",
+      "pass": true,
+      "actual": "-4",
+      "expected": "-4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.14:payout",
+      "pass": true,
+      "actual": "200",
+      "expected": "200",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.14:profit",
+      "pass": true,
+      "actual": "50",
+      "expected": "50",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.15:sd",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.15:var-units",
+      "pass": true,
+      "actual": "16",
+      "expected": "16",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.16:mean",
+      "pass": true,
+      "actual": "3/10",
+      "expected": "3/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.16:var",
+      "pass": true,
+      "actual": "21/100",
+      "expected": "21/100",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.17:mean",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.17:var",
+      "pass": true,
+      "actual": "21/10",
+      "expected": "21/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.18",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.19",
+      "pass": true,
+      "actual": "1/50",
+      "expected": "1/50",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.R1",
+      "pass": true,
+      "actual": "10",
+      "expected": "10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.R2",
+      "pass": true,
+      "actual": "1/25",
+      "expected": "1/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.R3",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G1",
+      "pass": true,
+      "actual": "128/625",
+      "expected": "128/625",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G2:p",
+      "pass": true,
+      "actual": "16/125",
+      "expected": "16/125",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G2:mean",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.01",
+      "pass": true,
+      "actual": "6/25",
+      "expected": "6/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.02",
+      "pass": true,
+      "actual": "3/8",
+      "expected": "3/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.03",
+      "pass": true,
+      "actual": "271/1000",
+      "expected": "271/1000",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.04",
+      "pass": true,
+      "actual": "1024/3125",
+      "expected": "1024/3125",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.05:mean",
+      "pass": true,
+      "actual": "30",
+      "expected": "30",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.05:sd",
+      "pass": true,
+      "actual": "sqrt(21)",
+      "expected": "sqrt(21)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.06",
+      "pass": true,
+      "actual": "[10, 10]",
+      "expected": "[10, 10]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.08",
+      "pass": true,
+      "actual": "2304/3125",
+      "expected": "2304/3125",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.09",
+      "pass": true,
+      "actual": "64/625",
+      "expected": "64/625",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.10",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.11",
+      "pass": true,
+      "actual": "16/25",
+      "expected": "16/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.14:mean",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.14:sd",
+      "pass": true,
+      "actual": "sqrt(105)/5",
+      "expected": "sqrt(105)/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.15:first",
+      "pass": true,
+      "actual": "[50, 50]",
+      "expected": "[50, 50]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.15:second",
+      "pass": true,
+      "actual": "[1, 9]",
+      "expected": "[1, 9]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.15:first-min",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.15:second-min",
+      "pass": true,
+      "actual": "False",
+      "expected": "False",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.17",
+      "pass": true,
+      "actual": "70",
+      "expected": "70",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.18",
+      "pass": true,
+      "actual": "0.5987369392383789",
+      "expected": "0.5987",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "7.19",
+      "pass": true,
+      "actual": "1600",
+      "expected": "1600",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R1",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R2:mean",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R2:var",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R2:sd",
+      "pass": true,
+      "actual": "sqrt(3)",
+      "expected": "sqrt(3)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.R3",
+      "pass": true,
+      "actual": "45",
+      "expected": "45",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.G1:0",
+      "pass": true,
+      "actual": "0.1353352832366127",
+      "expected": "0.1353",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.G1:1",
+      "pass": true,
+      "actual": "0.2706705664732254",
+      "expected": "0.2707",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.G2",
+      "pass": true,
+      "actual": "7/15",
+      "expected": "7/15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.01",
+      "pass": true,
+      "actual": "0.01831563888873418",
+      "expected": "0.0183",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.02",
+      "pass": true,
+      "actual": "0.07326255555493671",
+      "expected": "0.0733",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.03",
+      "pass": true,
+      "actual": "0.40600584970983805",
+      "expected": "0.406",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.04:mean",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.04:var",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.04:sd",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.05:half-hour",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.05:two-hours",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.07",
+      "pass": true,
+      "actual": "3/2",
+      "expected": "3/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.08",
+      "pass": true,
+      "actual": "7/12",
+      "expected": "7/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.09",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.10",
+      "pass": true,
+      "actual": "3/20",
+      "expected": "3/20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.11:mean",
+      "pass": true,
+      "actual": "7/2",
+      "expected": "7/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.11:var",
+      "pass": true,
+      "actual": "35/12",
+      "expected": "35/12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.14:ratio",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.16:lambda",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.16:zero",
+      "pass": true,
+      "actual": "0.36787944117144233",
+      "expected": "0.3679",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.17",
+      "pass": true,
+      "actual": "0.950212931632136",
+      "expected": "0.9502",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "8.18",
+      "pass": true,
+      "actual": "0.6065306597126334",
+      "expected": "0.6065",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.R1",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.R2",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.R3",
+      "pass": true,
+      "actual": "0.6826894921370859",
+      "expected": "0.68",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "9.G1:height",
+      "pass": true,
+      "actual": "1/10",
+      "expected": "1/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.G1:prob",
+      "pass": true,
+      "actual": "3/10",
+      "expected": "3/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.G1:mean",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.G2:p",
+      "pass": true,
+      "actual": "0.8413447460685429",
+      "expected": "0.8413",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.G2:middle",
+      "pass": true,
+      "actual": "0.6826894921370859",
+      "expected": "0.6827",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.01",
+      "pass": true,
+      "actual": "1/8",
+      "expected": "1/8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.02",
+      "pass": true,
+      "actual": "2/5",
+      "expected": "2/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.03",
+      "pass": true,
+      "actual": "5*sqrt(3)/3",
+      "expected": "5*sqrt(3)/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.04",
+      "pass": true,
+      "actual": "3/2",
+      "expected": "3/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.05",
+      "pass": true,
+      "actual": "0.9331927987311419",
+      "expected": "0.9332",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.06",
+      "pass": true,
+      "actual": "0.691462461274013",
+      "expected": "0.6915",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.07",
+      "pass": true,
+      "actual": "0.8185946141203637",
+      "expected": "0.8185",
+      "note": "book uses 4-dp table values 0.9772 - 0.1587",
+      "tol": 0.0001
+    },
+    {
+      "name": "9.08",
+      "pass": true,
+      "actual": "1.2815515655446004",
+      "expected": "1.2816",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.09",
+      "pass": true,
+      "actual": "80.25280000000001",
+      "expected": "80.25",
+      "note": "",
+      "tol": 0.01
+    },
+    {
+      "name": "9.10",
+      "pass": true,
+      "actual": "0.02275013194817921",
+      "expected": "0.0228",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.11",
+      "pass": true,
+      "actual": "0.04550026389635842",
+      "expected": "0.0455",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.12",
+      "pass": true,
+      "actual": "0.9544997361036416",
+      "expected": "0.95",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "9.13",
+      "pass": true,
+      "actual": "0.7286678781072347",
+      "expected": "0.7286",
+      "note": "book uses 4-dp table values 0.8643 - 0.1357",
+      "tol": 0.0001
+    },
+    {
+      "name": "9.17:0",
+      "pass": true,
+      "actual": "0.5",
+      "expected": "0.5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.17:1",
+      "pass": true,
+      "actual": "0.8413447460685429",
+      "expected": "0.8413",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "9.18:mean",
+      "pass": true,
+      "actual": "17/10",
+      "expected": "17/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.18:sd",
+      "pass": true,
+      "actual": "2/25",
+      "expected": "2/25",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R1",
+      "pass": true,
+      "actual": "5.0",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R2",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R3",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G1",
+      "pass": true,
+      "actual": "0.04898979485566356",
+      "expected": "0.049",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "10.G2:z",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "10.G2:p",
+      "pass": true,
+      "actual": "0.02275013194817921",
+      "expected": "0.0228",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "10.02",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.03",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.04",
+      "pass": true,
+      "actual": "0.02",
+      "expected": "0.02",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "10.09",
+      "pass": true,
+      "actual": "0.949157995752499",
+      "expected": "0.949",
+      "note": "",
+      "tol": 0.0005
+    },
+    {
+      "name": "10.15:count",
+      "pass": true,
+      "actual": "6.928203230275509",
+      "expected": "6.928",
+      "note": "",
+      "tol": 0.0005
+    },
+    {
+      "name": "10.15:prop",
+      "pass": true,
+      "actual": "0.034641016151377546",
+      "expected": "0.0346",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "10.18:sd",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "10.19",
+      "pass": true,
+      "actual": "100.0",
+      "expected": "100",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R1:low",
+      "pass": true,
+      "actual": "201/500",
+      "expected": "201/500",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R1:high",
+      "pass": true,
+      "actual": "299/500",
+      "expected": "299/500",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.R2",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.G1:low",
+      "pass": true,
+      "actual": "0.3445628283549747",
+      "expected": "0.345",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "11.G1:high",
+      "pass": true,
+      "actual": "0.45543717164502534",
+      "expected": "0.455",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "11.G2:low",
+      "pass": true,
+      "actual": "45.738",
+      "expected": "45.74",
+      "note": "",
+      "tol": 0.01
+    },
+    {
+      "name": "11.G2:high",
+      "pass": true,
+      "actual": "54.262",
+      "expected": "54.26",
+      "note": "",
+      "tol": 0.01
+    },
+    {
+      "name": "11.01",
+      "pass": true,
+      "actual": "3/10",
+      "expected": "3/10",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.03",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.04",
+      "pass": true,
+      "actual": "1.96",
+      "expected": "1.96",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.05:low",
+      "pass": true,
+      "actual": "0.23648874115560298",
+      "expected": "0.2365",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.05:high",
+      "pass": true,
+      "actual": "0.363511258844397",
+      "expected": "0.3635",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.06:low",
+      "pass": true,
+      "actual": "78.04",
+      "expected": "78.04",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "11.06:high",
+      "pass": true,
+      "actual": "81.96",
+      "expected": "81.96",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "11.10",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.11",
+      "pass": true,
+      "actual": "1068",
+      "expected": "1068",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.12",
+      "pass": true,
+      "actual": "97",
+      "expected": "97",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.16",
+      "pass": true,
+      "actual": "0.8953229620716905",
+      "expected": "0.895",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "11.16:reduction",
+      "pass": true,
+      "actual": "0.10467703792830951",
+      "expected": "0.105",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "11.19",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.R1",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.R2",
+      "pass": true,
+      "actual": "0.04999579029644097",
+      "expected": "0.05",
+      "note": "",
+      "tol": 0.0005
+    },
+    {
+      "name": "12.03",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.04",
+      "pass": true,
+      "actual": "0.012419330651552318",
+      "expected": "0.0124",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "12.05",
+      "pass": true,
+      "actual": "0.11506967022170829",
+      "expected": "0.1151",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "12.06:reject",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.13:expected",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.13:at-least-one",
+      "pass": true,
+      "actual": "67267626542454041806644399/104857600000000000000000000",
+      "expected": "0.642",
+      "note": "",
+      "tol": 0.0005
+    },
+    {
+      "name": "12.G1:z",
+      "pass": true,
+      "actual": "1.0",
+      "expected": "1",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "12.G1:p",
+      "pass": true,
+      "actual": "0.31731050786291415",
+      "expected": "0.3174",
+      "note": "book uses 4-dp table value 2 x 0.1587",
+      "tol": 0.0001
+    },
+    {
+      "name": "13.R1",
+      "pass": true,
+      "actual": "1/5",
+      "expected": "1/5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.R2",
+      "pass": true,
+      "actual": "1/20",
+      "expected": "1/20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.R3",
+      "pass": true,
+      "actual": "30",
+      "expected": "30",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.G1:z",
+      "pass": true,
+      "actual": "2.8284271247461894",
+      "expected": "2.83",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "13.G1:p",
+      "pass": true,
+      "actual": "0.004677734981047177",
+      "expected": "0.0047",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "13.G2:p",
+      "pass": true,
+      "actual": "0.04550026389635842",
+      "expected": "0.0455",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "13.01",
+      "pass": true,
+      "actual": "3/20",
+      "expected": "3/20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.02",
+      "pass": true,
+      "actual": "3/2",
+      "expected": "3/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.03",
+      "pass": true,
+      "actual": "21/11",
+      "expected": "21/11",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.05",
+      "pass": true,
+      "actual": "0.06999999999999999",
+      "expected": "0.07",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "13.06",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.07",
+      "pass": true,
+      "actual": "15",
+      "expected": "15",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.08",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.09",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.18:low",
+      "pass": true,
+      "actual": "0.0628",
+      "expected": "0.063",
+      "note": "",
+      "tol": 0.0005
+    },
+    {
+      "name": "13.18:high",
+      "pass": true,
+      "actual": "0.33720000000000006",
+      "expected": "0.337",
+      "note": "",
+      "tol": 0.0005
+    },
+    {
+      "name": "14.R1",
+      "pass": true,
+      "actual": "-1",
+      "expected": "-1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.R2",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.R3",
+      "pass": true,
+      "actual": "'[-1, 1]'",
+      "expected": "'[-1, 1]'",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:slope",
+      "pass": true,
+      "actual": "3/2",
+      "expected": "3/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:intercept",
+      "pass": true,
+      "actual": "2/3",
+      "expected": "2/3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:predictions",
+      "pass": true,
+      "actual": "[13/6, 11/3, 31/6]",
+      "expected": "[13/6, 11/3, 31/6]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:residuals",
+      "pass": true,
+      "actual": "[-1/6, 1/3, -1/6]",
+      "expected": "[-1/6, 1/3, -1/6]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:sse",
+      "pass": true,
+      "actual": "1/6",
+      "expected": "1/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:R2",
+      "pass": true,
+      "actual": "27/28",
+      "expected": "27/28",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1:r",
+      "pass": true,
+      "actual": "3*sqrt(21)/14",
+      "expected": "3*sqrt(21)/14",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.02",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.05",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.06",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.07",
+      "pass": true,
+      "actual": "17",
+      "expected": "17",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.08",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.09",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.10",
+      "pass": true,
+      "actual": "3/4",
+      "expected": "3/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.R1",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.08",
+      "pass": true,
+      "actual": "6",
+      "expected": "6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.R2",
+      "pass": true,
+      "actual": "7/20",
+      "expected": "7/20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.02",
+      "pass": true,
+      "actual": "0.014491376746189439",
+      "expected": "0.0145",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "reference:normal:0.00",
+      "pass": true,
+      "actual": "0.5",
+      "expected": "0.5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.01",
+      "pass": true,
+      "actual": "0.504",
+      "expected": "0.504",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.02",
+      "pass": true,
+      "actual": "0.508",
+      "expected": "0.508",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.03",
+      "pass": true,
+      "actual": "0.512",
+      "expected": "0.512",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.04",
+      "pass": true,
+      "actual": "0.516",
+      "expected": "0.516",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.05",
+      "pass": true,
+      "actual": "0.5199",
+      "expected": "0.5199",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.06",
+      "pass": true,
+      "actual": "0.5239",
+      "expected": "0.5239",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.07",
+      "pass": true,
+      "actual": "0.5279",
+      "expected": "0.5279",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.08",
+      "pass": true,
+      "actual": "0.5319",
+      "expected": "0.5319",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.09",
+      "pass": true,
+      "actual": "0.5359",
+      "expected": "0.5359",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.10",
+      "pass": true,
+      "actual": "0.5398",
+      "expected": "0.5398",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.11",
+      "pass": true,
+      "actual": "0.5438",
+      "expected": "0.5438",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.12",
+      "pass": true,
+      "actual": "0.5478",
+      "expected": "0.5478",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.13",
+      "pass": true,
+      "actual": "0.5517",
+      "expected": "0.5517",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.14",
+      "pass": true,
+      "actual": "0.5557",
+      "expected": "0.5557",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.15",
+      "pass": true,
+      "actual": "0.5596",
+      "expected": "0.5596",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.16",
+      "pass": true,
+      "actual": "0.5636",
+      "expected": "0.5636",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.17",
+      "pass": true,
+      "actual": "0.5675",
+      "expected": "0.5675",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.18",
+      "pass": true,
+      "actual": "0.5714",
+      "expected": "0.5714",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.19",
+      "pass": true,
+      "actual": "0.5753",
+      "expected": "0.5753",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.20",
+      "pass": true,
+      "actual": "0.5793",
+      "expected": "0.5793",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.21",
+      "pass": true,
+      "actual": "0.5832",
+      "expected": "0.5832",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.22",
+      "pass": true,
+      "actual": "0.5871",
+      "expected": "0.5871",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.23",
+      "pass": true,
+      "actual": "0.591",
+      "expected": "0.591",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.24",
+      "pass": true,
+      "actual": "0.5948",
+      "expected": "0.5948",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.25",
+      "pass": true,
+      "actual": "0.5987",
+      "expected": "0.5987",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.26",
+      "pass": true,
+      "actual": "0.6026",
+      "expected": "0.6026",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.27",
+      "pass": true,
+      "actual": "0.6064",
+      "expected": "0.6064",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.28",
+      "pass": true,
+      "actual": "0.6103",
+      "expected": "0.6103",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.29",
+      "pass": true,
+      "actual": "0.6141",
+      "expected": "0.6141",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.30",
+      "pass": true,
+      "actual": "0.6179",
+      "expected": "0.6179",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.31",
+      "pass": true,
+      "actual": "0.6217",
+      "expected": "0.6217",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.32",
+      "pass": true,
+      "actual": "0.6255",
+      "expected": "0.6255",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.33",
+      "pass": true,
+      "actual": "0.6293",
+      "expected": "0.6293",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.34",
+      "pass": true,
+      "actual": "0.6331",
+      "expected": "0.6331",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.35",
+      "pass": true,
+      "actual": "0.6368",
+      "expected": "0.6368",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.36",
+      "pass": true,
+      "actual": "0.6406",
+      "expected": "0.6406",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.37",
+      "pass": true,
+      "actual": "0.6443",
+      "expected": "0.6443",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.38",
+      "pass": true,
+      "actual": "0.648",
+      "expected": "0.648",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.39",
+      "pass": true,
+      "actual": "0.6517",
+      "expected": "0.6517",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.40",
+      "pass": true,
+      "actual": "0.6554",
+      "expected": "0.6554",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.41",
+      "pass": true,
+      "actual": "0.6591",
+      "expected": "0.6591",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.42",
+      "pass": true,
+      "actual": "0.6628",
+      "expected": "0.6628",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.43",
+      "pass": true,
+      "actual": "0.6664",
+      "expected": "0.6664",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.44",
+      "pass": true,
+      "actual": "0.67",
+      "expected": "0.67",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.45",
+      "pass": true,
+      "actual": "0.6736",
+      "expected": "0.6736",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.46",
+      "pass": true,
+      "actual": "0.6772",
+      "expected": "0.6772",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.47",
+      "pass": true,
+      "actual": "0.6808",
+      "expected": "0.6808",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.48",
+      "pass": true,
+      "actual": "0.6844",
+      "expected": "0.6844",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.49",
+      "pass": true,
+      "actual": "0.6879",
+      "expected": "0.6879",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.50",
+      "pass": true,
+      "actual": "0.6915",
+      "expected": "0.6915",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.51",
+      "pass": true,
+      "actual": "0.695",
+      "expected": "0.695",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.52",
+      "pass": true,
+      "actual": "0.6985",
+      "expected": "0.6985",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.53",
+      "pass": true,
+      "actual": "0.7019",
+      "expected": "0.7019",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.54",
+      "pass": true,
+      "actual": "0.7054",
+      "expected": "0.7054",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.55",
+      "pass": true,
+      "actual": "0.7088",
+      "expected": "0.7088",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.56",
+      "pass": true,
+      "actual": "0.7123",
+      "expected": "0.7123",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.57",
+      "pass": true,
+      "actual": "0.7157",
+      "expected": "0.7157",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.58",
+      "pass": true,
+      "actual": "0.719",
+      "expected": "0.719",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.59",
+      "pass": true,
+      "actual": "0.7224",
+      "expected": "0.7224",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.60",
+      "pass": true,
+      "actual": "0.7257",
+      "expected": "0.7257",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.61",
+      "pass": true,
+      "actual": "0.7291",
+      "expected": "0.7291",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.62",
+      "pass": true,
+      "actual": "0.7324",
+      "expected": "0.7324",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.63",
+      "pass": true,
+      "actual": "0.7357",
+      "expected": "0.7357",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.64",
+      "pass": true,
+      "actual": "0.7389",
+      "expected": "0.7389",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.65",
+      "pass": true,
+      "actual": "0.7422",
+      "expected": "0.7422",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.66",
+      "pass": true,
+      "actual": "0.7454",
+      "expected": "0.7454",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.67",
+      "pass": true,
+      "actual": "0.7486",
+      "expected": "0.7486",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.68",
+      "pass": true,
+      "actual": "0.7517",
+      "expected": "0.7517",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.69",
+      "pass": true,
+      "actual": "0.7549",
+      "expected": "0.7549",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.70",
+      "pass": true,
+      "actual": "0.758",
+      "expected": "0.758",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.71",
+      "pass": true,
+      "actual": "0.7611",
+      "expected": "0.7611",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.72",
+      "pass": true,
+      "actual": "0.7642",
+      "expected": "0.7642",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.73",
+      "pass": true,
+      "actual": "0.7673",
+      "expected": "0.7673",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.74",
+      "pass": true,
+      "actual": "0.7704",
+      "expected": "0.7704",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.75",
+      "pass": true,
+      "actual": "0.7734",
+      "expected": "0.7734",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.76",
+      "pass": true,
+      "actual": "0.7764",
+      "expected": "0.7764",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.77",
+      "pass": true,
+      "actual": "0.7794",
+      "expected": "0.7794",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.78",
+      "pass": true,
+      "actual": "0.7823",
+      "expected": "0.7823",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.79",
+      "pass": true,
+      "actual": "0.7852",
+      "expected": "0.7852",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.80",
+      "pass": true,
+      "actual": "0.7881",
+      "expected": "0.7881",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.81",
+      "pass": true,
+      "actual": "0.791",
+      "expected": "0.791",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.82",
+      "pass": true,
+      "actual": "0.7939",
+      "expected": "0.7939",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.83",
+      "pass": true,
+      "actual": "0.7967",
+      "expected": "0.7967",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.84",
+      "pass": true,
+      "actual": "0.7995",
+      "expected": "0.7995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.85",
+      "pass": true,
+      "actual": "0.8023",
+      "expected": "0.8023",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.86",
+      "pass": true,
+      "actual": "0.8051",
+      "expected": "0.8051",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.87",
+      "pass": true,
+      "actual": "0.8078",
+      "expected": "0.8078",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.88",
+      "pass": true,
+      "actual": "0.8106",
+      "expected": "0.8106",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.89",
+      "pass": true,
+      "actual": "0.8133",
+      "expected": "0.8133",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.90",
+      "pass": true,
+      "actual": "0.8159",
+      "expected": "0.8159",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.91",
+      "pass": true,
+      "actual": "0.8186",
+      "expected": "0.8186",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.92",
+      "pass": true,
+      "actual": "0.8212",
+      "expected": "0.8212",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.93",
+      "pass": true,
+      "actual": "0.8238",
+      "expected": "0.8238",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.94",
+      "pass": true,
+      "actual": "0.8264",
+      "expected": "0.8264",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.95",
+      "pass": true,
+      "actual": "0.8289",
+      "expected": "0.8289",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.96",
+      "pass": true,
+      "actual": "0.8315",
+      "expected": "0.8315",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.97",
+      "pass": true,
+      "actual": "0.834",
+      "expected": "0.834",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.98",
+      "pass": true,
+      "actual": "0.8365",
+      "expected": "0.8365",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:0.99",
+      "pass": true,
+      "actual": "0.8389",
+      "expected": "0.8389",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.00",
+      "pass": true,
+      "actual": "0.8413",
+      "expected": "0.8413",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.01",
+      "pass": true,
+      "actual": "0.8438",
+      "expected": "0.8438",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.02",
+      "pass": true,
+      "actual": "0.8461",
+      "expected": "0.8461",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.03",
+      "pass": true,
+      "actual": "0.8485",
+      "expected": "0.8485",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.04",
+      "pass": true,
+      "actual": "0.8508",
+      "expected": "0.8508",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.05",
+      "pass": true,
+      "actual": "0.8531",
+      "expected": "0.8531",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.06",
+      "pass": true,
+      "actual": "0.8554",
+      "expected": "0.8554",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.07",
+      "pass": true,
+      "actual": "0.8577",
+      "expected": "0.8577",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.08",
+      "pass": true,
+      "actual": "0.8599",
+      "expected": "0.8599",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.09",
+      "pass": true,
+      "actual": "0.8621",
+      "expected": "0.8621",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.10",
+      "pass": true,
+      "actual": "0.8643",
+      "expected": "0.8643",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.11",
+      "pass": true,
+      "actual": "0.8665",
+      "expected": "0.8665",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.12",
+      "pass": true,
+      "actual": "0.8686",
+      "expected": "0.8686",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.13",
+      "pass": true,
+      "actual": "0.8708",
+      "expected": "0.8708",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.14",
+      "pass": true,
+      "actual": "0.8729",
+      "expected": "0.8729",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.15",
+      "pass": true,
+      "actual": "0.8749",
+      "expected": "0.8749",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.16",
+      "pass": true,
+      "actual": "0.877",
+      "expected": "0.877",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.17",
+      "pass": true,
+      "actual": "0.879",
+      "expected": "0.879",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.18",
+      "pass": true,
+      "actual": "0.881",
+      "expected": "0.881",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.19",
+      "pass": true,
+      "actual": "0.883",
+      "expected": "0.883",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.20",
+      "pass": true,
+      "actual": "0.8849",
+      "expected": "0.8849",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.21",
+      "pass": true,
+      "actual": "0.8869",
+      "expected": "0.8869",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.22",
+      "pass": true,
+      "actual": "0.8888",
+      "expected": "0.8888",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.23",
+      "pass": true,
+      "actual": "0.8907",
+      "expected": "0.8907",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.24",
+      "pass": true,
+      "actual": "0.8925",
+      "expected": "0.8925",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.25",
+      "pass": true,
+      "actual": "0.8944",
+      "expected": "0.8944",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.26",
+      "pass": true,
+      "actual": "0.8962",
+      "expected": "0.8962",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.27",
+      "pass": true,
+      "actual": "0.898",
+      "expected": "0.898",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.28",
+      "pass": true,
+      "actual": "0.8997",
+      "expected": "0.8997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.29",
+      "pass": true,
+      "actual": "0.9015",
+      "expected": "0.9015",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.30",
+      "pass": true,
+      "actual": "0.9032",
+      "expected": "0.9032",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.31",
+      "pass": true,
+      "actual": "0.9049",
+      "expected": "0.9049",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.32",
+      "pass": true,
+      "actual": "0.9066",
+      "expected": "0.9066",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.33",
+      "pass": true,
+      "actual": "0.9082",
+      "expected": "0.9082",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.34",
+      "pass": true,
+      "actual": "0.9099",
+      "expected": "0.9099",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.35",
+      "pass": true,
+      "actual": "0.9115",
+      "expected": "0.9115",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.36",
+      "pass": true,
+      "actual": "0.9131",
+      "expected": "0.9131",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.37",
+      "pass": true,
+      "actual": "0.9147",
+      "expected": "0.9147",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.38",
+      "pass": true,
+      "actual": "0.9162",
+      "expected": "0.9162",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.39",
+      "pass": true,
+      "actual": "0.9177",
+      "expected": "0.9177",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.40",
+      "pass": true,
+      "actual": "0.9192",
+      "expected": "0.9192",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.41",
+      "pass": true,
+      "actual": "0.9207",
+      "expected": "0.9207",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.42",
+      "pass": true,
+      "actual": "0.9222",
+      "expected": "0.9222",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.43",
+      "pass": true,
+      "actual": "0.9236",
+      "expected": "0.9236",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.44",
+      "pass": true,
+      "actual": "0.9251",
+      "expected": "0.9251",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.45",
+      "pass": true,
+      "actual": "0.9265",
+      "expected": "0.9265",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.46",
+      "pass": true,
+      "actual": "0.9279",
+      "expected": "0.9279",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.47",
+      "pass": true,
+      "actual": "0.9292",
+      "expected": "0.9292",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.48",
+      "pass": true,
+      "actual": "0.9306",
+      "expected": "0.9306",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.49",
+      "pass": true,
+      "actual": "0.9319",
+      "expected": "0.9319",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.50",
+      "pass": true,
+      "actual": "0.9332",
+      "expected": "0.9332",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.51",
+      "pass": true,
+      "actual": "0.9345",
+      "expected": "0.9345",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.52",
+      "pass": true,
+      "actual": "0.9357",
+      "expected": "0.9357",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.53",
+      "pass": true,
+      "actual": "0.937",
+      "expected": "0.937",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.54",
+      "pass": true,
+      "actual": "0.9382",
+      "expected": "0.9382",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.55",
+      "pass": true,
+      "actual": "0.9394",
+      "expected": "0.9394",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.56",
+      "pass": true,
+      "actual": "0.9406",
+      "expected": "0.9406",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.57",
+      "pass": true,
+      "actual": "0.9418",
+      "expected": "0.9418",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.58",
+      "pass": true,
+      "actual": "0.9429",
+      "expected": "0.9429",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.59",
+      "pass": true,
+      "actual": "0.9441",
+      "expected": "0.9441",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.60",
+      "pass": true,
+      "actual": "0.9452",
+      "expected": "0.9452",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.61",
+      "pass": true,
+      "actual": "0.9463",
+      "expected": "0.9463",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.62",
+      "pass": true,
+      "actual": "0.9474",
+      "expected": "0.9474",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.63",
+      "pass": true,
+      "actual": "0.9484",
+      "expected": "0.9484",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.64",
+      "pass": true,
+      "actual": "0.9495",
+      "expected": "0.9495",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.65",
+      "pass": true,
+      "actual": "0.9505",
+      "expected": "0.9505",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.66",
+      "pass": true,
+      "actual": "0.9515",
+      "expected": "0.9515",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.67",
+      "pass": true,
+      "actual": "0.9525",
+      "expected": "0.9525",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.68",
+      "pass": true,
+      "actual": "0.9535",
+      "expected": "0.9535",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.69",
+      "pass": true,
+      "actual": "0.9545",
+      "expected": "0.9545",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.70",
+      "pass": true,
+      "actual": "0.9554",
+      "expected": "0.9554",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.71",
+      "pass": true,
+      "actual": "0.9564",
+      "expected": "0.9564",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.72",
+      "pass": true,
+      "actual": "0.9573",
+      "expected": "0.9573",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.73",
+      "pass": true,
+      "actual": "0.9582",
+      "expected": "0.9582",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.74",
+      "pass": true,
+      "actual": "0.9591",
+      "expected": "0.9591",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.75",
+      "pass": true,
+      "actual": "0.9599",
+      "expected": "0.9599",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.76",
+      "pass": true,
+      "actual": "0.9608",
+      "expected": "0.9608",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.77",
+      "pass": true,
+      "actual": "0.9616",
+      "expected": "0.9616",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.78",
+      "pass": true,
+      "actual": "0.9625",
+      "expected": "0.9625",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.79",
+      "pass": true,
+      "actual": "0.9633",
+      "expected": "0.9633",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.80",
+      "pass": true,
+      "actual": "0.9641",
+      "expected": "0.9641",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.81",
+      "pass": true,
+      "actual": "0.9649",
+      "expected": "0.9649",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.82",
+      "pass": true,
+      "actual": "0.9656",
+      "expected": "0.9656",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.83",
+      "pass": true,
+      "actual": "0.9664",
+      "expected": "0.9664",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.84",
+      "pass": true,
+      "actual": "0.9671",
+      "expected": "0.9671",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.85",
+      "pass": true,
+      "actual": "0.9678",
+      "expected": "0.9678",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.86",
+      "pass": true,
+      "actual": "0.9686",
+      "expected": "0.9686",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.87",
+      "pass": true,
+      "actual": "0.9693",
+      "expected": "0.9693",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.88",
+      "pass": true,
+      "actual": "0.9699",
+      "expected": "0.9699",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.89",
+      "pass": true,
+      "actual": "0.9706",
+      "expected": "0.9706",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.90",
+      "pass": true,
+      "actual": "0.9713",
+      "expected": "0.9713",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.91",
+      "pass": true,
+      "actual": "0.9719",
+      "expected": "0.9719",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.92",
+      "pass": true,
+      "actual": "0.9726",
+      "expected": "0.9726",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.93",
+      "pass": true,
+      "actual": "0.9732",
+      "expected": "0.9732",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.94",
+      "pass": true,
+      "actual": "0.9738",
+      "expected": "0.9738",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.95",
+      "pass": true,
+      "actual": "0.9744",
+      "expected": "0.9744",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.96",
+      "pass": true,
+      "actual": "0.975",
+      "expected": "0.975",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.97",
+      "pass": true,
+      "actual": "0.9756",
+      "expected": "0.9756",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.98",
+      "pass": true,
+      "actual": "0.9761",
+      "expected": "0.9761",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:1.99",
+      "pass": true,
+      "actual": "0.9767",
+      "expected": "0.9767",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.00",
+      "pass": true,
+      "actual": "0.9772",
+      "expected": "0.9772",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.01",
+      "pass": true,
+      "actual": "0.9778",
+      "expected": "0.9778",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.02",
+      "pass": true,
+      "actual": "0.9783",
+      "expected": "0.9783",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.03",
+      "pass": true,
+      "actual": "0.9788",
+      "expected": "0.9788",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.04",
+      "pass": true,
+      "actual": "0.9793",
+      "expected": "0.9793",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.05",
+      "pass": true,
+      "actual": "0.9798",
+      "expected": "0.9798",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.06",
+      "pass": true,
+      "actual": "0.9803",
+      "expected": "0.9803",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.07",
+      "pass": true,
+      "actual": "0.9808",
+      "expected": "0.9808",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.08",
+      "pass": true,
+      "actual": "0.9812",
+      "expected": "0.9812",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.09",
+      "pass": true,
+      "actual": "0.9817",
+      "expected": "0.9817",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.10",
+      "pass": true,
+      "actual": "0.9821",
+      "expected": "0.9821",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.11",
+      "pass": true,
+      "actual": "0.9826",
+      "expected": "0.9826",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.12",
+      "pass": true,
+      "actual": "0.983",
+      "expected": "0.983",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.13",
+      "pass": true,
+      "actual": "0.9834",
+      "expected": "0.9834",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.14",
+      "pass": true,
+      "actual": "0.9838",
+      "expected": "0.9838",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.15",
+      "pass": true,
+      "actual": "0.9842",
+      "expected": "0.9842",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.16",
+      "pass": true,
+      "actual": "0.9846",
+      "expected": "0.9846",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.17",
+      "pass": true,
+      "actual": "0.985",
+      "expected": "0.985",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.18",
+      "pass": true,
+      "actual": "0.9854",
+      "expected": "0.9854",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.19",
+      "pass": true,
+      "actual": "0.9857",
+      "expected": "0.9857",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.20",
+      "pass": true,
+      "actual": "0.9861",
+      "expected": "0.9861",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.21",
+      "pass": true,
+      "actual": "0.9864",
+      "expected": "0.9864",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.22",
+      "pass": true,
+      "actual": "0.9868",
+      "expected": "0.9868",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.23",
+      "pass": true,
+      "actual": "0.9871",
+      "expected": "0.9871",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.24",
+      "pass": true,
+      "actual": "0.9875",
+      "expected": "0.9875",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.25",
+      "pass": true,
+      "actual": "0.9878",
+      "expected": "0.9878",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.26",
+      "pass": true,
+      "actual": "0.9881",
+      "expected": "0.9881",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.27",
+      "pass": true,
+      "actual": "0.9884",
+      "expected": "0.9884",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.28",
+      "pass": true,
+      "actual": "0.9887",
+      "expected": "0.9887",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.29",
+      "pass": true,
+      "actual": "0.989",
+      "expected": "0.989",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.30",
+      "pass": true,
+      "actual": "0.9893",
+      "expected": "0.9893",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.31",
+      "pass": true,
+      "actual": "0.9896",
+      "expected": "0.9896",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.32",
+      "pass": true,
+      "actual": "0.9898",
+      "expected": "0.9898",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.33",
+      "pass": true,
+      "actual": "0.9901",
+      "expected": "0.9901",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.34",
+      "pass": true,
+      "actual": "0.9904",
+      "expected": "0.9904",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.35",
+      "pass": true,
+      "actual": "0.9906",
+      "expected": "0.9906",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.36",
+      "pass": true,
+      "actual": "0.9909",
+      "expected": "0.9909",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.37",
+      "pass": true,
+      "actual": "0.9911",
+      "expected": "0.9911",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.38",
+      "pass": true,
+      "actual": "0.9913",
+      "expected": "0.9913",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.39",
+      "pass": true,
+      "actual": "0.9916",
+      "expected": "0.9916",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.40",
+      "pass": true,
+      "actual": "0.9918",
+      "expected": "0.9918",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.41",
+      "pass": true,
+      "actual": "0.992",
+      "expected": "0.992",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.42",
+      "pass": true,
+      "actual": "0.9922",
+      "expected": "0.9922",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.43",
+      "pass": true,
+      "actual": "0.9925",
+      "expected": "0.9925",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.44",
+      "pass": true,
+      "actual": "0.9927",
+      "expected": "0.9927",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.45",
+      "pass": true,
+      "actual": "0.9929",
+      "expected": "0.9929",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.46",
+      "pass": true,
+      "actual": "0.9931",
+      "expected": "0.9931",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.47",
+      "pass": true,
+      "actual": "0.9932",
+      "expected": "0.9932",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.48",
+      "pass": true,
+      "actual": "0.9934",
+      "expected": "0.9934",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.49",
+      "pass": true,
+      "actual": "0.9936",
+      "expected": "0.9936",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.50",
+      "pass": true,
+      "actual": "0.9938",
+      "expected": "0.9938",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.51",
+      "pass": true,
+      "actual": "0.994",
+      "expected": "0.994",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.52",
+      "pass": true,
+      "actual": "0.9941",
+      "expected": "0.9941",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.53",
+      "pass": true,
+      "actual": "0.9943",
+      "expected": "0.9943",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.54",
+      "pass": true,
+      "actual": "0.9945",
+      "expected": "0.9945",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.55",
+      "pass": true,
+      "actual": "0.9946",
+      "expected": "0.9946",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.56",
+      "pass": true,
+      "actual": "0.9948",
+      "expected": "0.9948",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.57",
+      "pass": true,
+      "actual": "0.9949",
+      "expected": "0.9949",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.58",
+      "pass": true,
+      "actual": "0.9951",
+      "expected": "0.9951",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.59",
+      "pass": true,
+      "actual": "0.9952",
+      "expected": "0.9952",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.60",
+      "pass": true,
+      "actual": "0.9953",
+      "expected": "0.9953",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.61",
+      "pass": true,
+      "actual": "0.9955",
+      "expected": "0.9955",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.62",
+      "pass": true,
+      "actual": "0.9956",
+      "expected": "0.9956",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.63",
+      "pass": true,
+      "actual": "0.9957",
+      "expected": "0.9957",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.64",
+      "pass": true,
+      "actual": "0.9959",
+      "expected": "0.9959",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.65",
+      "pass": true,
+      "actual": "0.996",
+      "expected": "0.996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.66",
+      "pass": true,
+      "actual": "0.9961",
+      "expected": "0.9961",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.67",
+      "pass": true,
+      "actual": "0.9962",
+      "expected": "0.9962",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.68",
+      "pass": true,
+      "actual": "0.9963",
+      "expected": "0.9963",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.69",
+      "pass": true,
+      "actual": "0.9964",
+      "expected": "0.9964",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.70",
+      "pass": true,
+      "actual": "0.9965",
+      "expected": "0.9965",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.71",
+      "pass": true,
+      "actual": "0.9966",
+      "expected": "0.9966",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.72",
+      "pass": true,
+      "actual": "0.9967",
+      "expected": "0.9967",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.73",
+      "pass": true,
+      "actual": "0.9968",
+      "expected": "0.9968",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.74",
+      "pass": true,
+      "actual": "0.9969",
+      "expected": "0.9969",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.75",
+      "pass": true,
+      "actual": "0.997",
+      "expected": "0.997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.76",
+      "pass": true,
+      "actual": "0.9971",
+      "expected": "0.9971",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.77",
+      "pass": true,
+      "actual": "0.9972",
+      "expected": "0.9972",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.78",
+      "pass": true,
+      "actual": "0.9973",
+      "expected": "0.9973",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.79",
+      "pass": true,
+      "actual": "0.9974",
+      "expected": "0.9974",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.80",
+      "pass": true,
+      "actual": "0.9974",
+      "expected": "0.9974",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.81",
+      "pass": true,
+      "actual": "0.9975",
+      "expected": "0.9975",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.82",
+      "pass": true,
+      "actual": "0.9976",
+      "expected": "0.9976",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.83",
+      "pass": true,
+      "actual": "0.9977",
+      "expected": "0.9977",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.84",
+      "pass": true,
+      "actual": "0.9977",
+      "expected": "0.9977",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.85",
+      "pass": true,
+      "actual": "0.9978",
+      "expected": "0.9978",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.86",
+      "pass": true,
+      "actual": "0.9979",
+      "expected": "0.9979",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.87",
+      "pass": true,
+      "actual": "0.9979",
+      "expected": "0.9979",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.88",
+      "pass": true,
+      "actual": "0.998",
+      "expected": "0.998",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.89",
+      "pass": true,
+      "actual": "0.9981",
+      "expected": "0.9981",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.90",
+      "pass": true,
+      "actual": "0.9981",
+      "expected": "0.9981",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.91",
+      "pass": true,
+      "actual": "0.9982",
+      "expected": "0.9982",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.92",
+      "pass": true,
+      "actual": "0.9982",
+      "expected": "0.9982",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.93",
+      "pass": true,
+      "actual": "0.9983",
+      "expected": "0.9983",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.94",
+      "pass": true,
+      "actual": "0.9984",
+      "expected": "0.9984",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.95",
+      "pass": true,
+      "actual": "0.9984",
+      "expected": "0.9984",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.96",
+      "pass": true,
+      "actual": "0.9985",
+      "expected": "0.9985",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.97",
+      "pass": true,
+      "actual": "0.9985",
+      "expected": "0.9985",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.98",
+      "pass": true,
+      "actual": "0.9986",
+      "expected": "0.9986",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:2.99",
+      "pass": true,
+      "actual": "0.9986",
+      "expected": "0.9986",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.00",
+      "pass": true,
+      "actual": "0.9987",
+      "expected": "0.9987",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.01",
+      "pass": true,
+      "actual": "0.9987",
+      "expected": "0.9987",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.02",
+      "pass": true,
+      "actual": "0.9987",
+      "expected": "0.9987",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.03",
+      "pass": true,
+      "actual": "0.9988",
+      "expected": "0.9988",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.04",
+      "pass": true,
+      "actual": "0.9988",
+      "expected": "0.9988",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.05",
+      "pass": true,
+      "actual": "0.9989",
+      "expected": "0.9989",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.06",
+      "pass": true,
+      "actual": "0.9989",
+      "expected": "0.9989",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.07",
+      "pass": true,
+      "actual": "0.9989",
+      "expected": "0.9989",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.08",
+      "pass": true,
+      "actual": "0.999",
+      "expected": "0.999",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.09",
+      "pass": true,
+      "actual": "0.999",
+      "expected": "0.999",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.10",
+      "pass": true,
+      "actual": "0.999",
+      "expected": "0.999",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.11",
+      "pass": true,
+      "actual": "0.9991",
+      "expected": "0.9991",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.12",
+      "pass": true,
+      "actual": "0.9991",
+      "expected": "0.9991",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.13",
+      "pass": true,
+      "actual": "0.9991",
+      "expected": "0.9991",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.14",
+      "pass": true,
+      "actual": "0.9992",
+      "expected": "0.9992",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.15",
+      "pass": true,
+      "actual": "0.9992",
+      "expected": "0.9992",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.16",
+      "pass": true,
+      "actual": "0.9992",
+      "expected": "0.9992",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.17",
+      "pass": true,
+      "actual": "0.9992",
+      "expected": "0.9992",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.18",
+      "pass": true,
+      "actual": "0.9993",
+      "expected": "0.9993",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.19",
+      "pass": true,
+      "actual": "0.9993",
+      "expected": "0.9993",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.20",
+      "pass": true,
+      "actual": "0.9993",
+      "expected": "0.9993",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.21",
+      "pass": true,
+      "actual": "0.9993",
+      "expected": "0.9993",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.22",
+      "pass": true,
+      "actual": "0.9994",
+      "expected": "0.9994",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.23",
+      "pass": true,
+      "actual": "0.9994",
+      "expected": "0.9994",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.24",
+      "pass": true,
+      "actual": "0.9994",
+      "expected": "0.9994",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.25",
+      "pass": true,
+      "actual": "0.9994",
+      "expected": "0.9994",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.26",
+      "pass": true,
+      "actual": "0.9994",
+      "expected": "0.9994",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.27",
+      "pass": true,
+      "actual": "0.9995",
+      "expected": "0.9995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.28",
+      "pass": true,
+      "actual": "0.9995",
+      "expected": "0.9995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.29",
+      "pass": true,
+      "actual": "0.9995",
+      "expected": "0.9995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.30",
+      "pass": true,
+      "actual": "0.9995",
+      "expected": "0.9995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.31",
+      "pass": true,
+      "actual": "0.9995",
+      "expected": "0.9995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.32",
+      "pass": true,
+      "actual": "0.9995",
+      "expected": "0.9995",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.33",
+      "pass": true,
+      "actual": "0.9996",
+      "expected": "0.9996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.34",
+      "pass": true,
+      "actual": "0.9996",
+      "expected": "0.9996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.35",
+      "pass": true,
+      "actual": "0.9996",
+      "expected": "0.9996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.36",
+      "pass": true,
+      "actual": "0.9996",
+      "expected": "0.9996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.37",
+      "pass": true,
+      "actual": "0.9996",
+      "expected": "0.9996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.38",
+      "pass": true,
+      "actual": "0.9996",
+      "expected": "0.9996",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.39",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.40",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.41",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.42",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.43",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.44",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.45",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.46",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.47",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.48",
+      "pass": true,
+      "actual": "0.9997",
+      "expected": "0.9997",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal:3.49",
+      "pass": true,
+      "actual": "0.9998",
+      "expected": "0.9998",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:normal-table-entries",
+      "pass": true,
+      "actual": "350",
+      "expected": "350",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:t-columns",
+      "pass": true,
+      "actual": "17",
+      "expected": "17",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "reference:t:1",
+      "pass": true,
+      "actual": "12.71",
+      "expected": "12.706204736174666",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:2",
+      "pass": true,
+      "actual": "4.303",
+      "expected": "4.3026527297494574",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:3",
+      "pass": true,
+      "actual": "3.182",
+      "expected": "3.1824463052837055",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:4",
+      "pass": true,
+      "actual": "2.776",
+      "expected": "2.7764451051977908",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:5",
+      "pass": true,
+      "actual": "2.571",
+      "expected": "2.570581835636313",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:6",
+      "pass": true,
+      "actual": "2.447",
+      "expected": "2.446911851144968",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:8",
+      "pass": true,
+      "actual": "2.306",
+      "expected": "2.306004135204165",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:10",
+      "pass": true,
+      "actual": "2.228",
+      "expected": "2.228138851986272",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:12",
+      "pass": true,
+      "actual": "2.179",
+      "expected": "2.178812829667227",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:15",
+      "pass": true,
+      "actual": "2.131",
+      "expected": "2.131449545559774",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:20",
+      "pass": true,
+      "actual": "2.086",
+      "expected": "2.085963447265864",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:25",
+      "pass": true,
+      "actual": "2.06",
+      "expected": "2.0595385527532963",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:30",
+      "pass": true,
+      "actual": "2.042",
+      "expected": "2.0422724563012364",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:40",
+      "pass": true,
+      "actual": "2.021",
+      "expected": "2.0210753903062715",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:60",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2.0002978220142573",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:120",
+      "pass": true,
+      "actual": "1.98",
+      "expected": "1.9799304050824373",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:t:\u221e",
+      "pass": true,
+      "actual": "1.96",
+      "expected": "1.9599639845400532",
+      "note": "",
+      "tol": 0.005
+    },
+    {
+      "name": "reference:z90",
+      "pass": true,
+      "actual": "1.6449",
+      "expected": "1.6448536269514715",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "reference:z95",
+      "pass": true,
+      "actual": "1.96",
+      "expected": "1.9599639845400532",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "reference:z99",
+      "pass": true,
+      "actual": "2.5758",
+      "expected": "2.575829303548897",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "reference:p90",
+      "pass": true,
+      "actual": "1.2816",
+      "expected": "1.2815515655446004",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "reference:p95",
+      "pass": true,
+      "actual": "1.6449",
+      "expected": "1.6448536269514715",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "reference:p99",
+      "pass": true,
+      "actual": "2.3263",
+      "expected": "2.326347874040839",
+      "note": "",
+      "tol": 5e-05
+    },
+    {
+      "name": "figures:count",
+      "pass": true,
+      "actual": "38",
+      "expected": "38",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "figures:unique",
+      "pass": true,
+      "actual": "38",
+      "expected": "38",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "figures:defined",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    }
+  ]
+}

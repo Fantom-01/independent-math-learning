@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "checks": 17,
+    "passed": 17,
+    "failed": 0,
+    "failures": []
+  },
+  "results": [
+    {
+      "name": "uniform-density: height 1/8",
+      "pass": true,
+      "detail": "0.125"
+    },
+    {
+      "name": "uniform-density: total area 1",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "name": "density-area: total area 1",
+      "pass": true,
+      "detail": "0.9999603359588192"
+    },
+    {
+      "name": "density-area: shaded P(1<X<5) = 1/2",
+      "pass": true,
+      "detail": "0.49997046550021806"
+    },
+    {
+      "name": "normal-empirical: 68% label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "normal-empirical: two 13.5% labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "normal-empirical: two 2.35% labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "normal-approx: 31 bars",
+      "pass": true,
+      "detail": "31"
+    },
+    {
+      "name": "normal-approx: probabilities sum to 1",
+      "pass": true,
+      "detail": "0.9982100696085097"
+    },
+    {
+      "name": "normal-approx: tallest bar at 50",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "name": "clt-skew: population is exponential with mean = SD",
+      "pass": true,
+      "detail": "4.500000000000007"
+    },
+    {
+      "name": "clt-skew: sampling distribution centred at the mean",
+      "pass": true,
+      "detail": "4.5000013545403705"
+    },
+    {
+      "name": "clt-skew: SE = SD/sqrt(25)",
+      "pass": true,
+      "detail": "0.9008192844698147"
+    },
+    {
+      "name": "clt-skew: sampling density has area 1",
+      "pass": true,
+      "detail": "0.9999997099562581"
+    },
+    {
+      "name": "residual-plot: reference line at residual 0",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "residual-plot: residuals straddle zero",
+      "pass": true,
+      "detail": "-0.5,-0.15000000000000002,0.1499999999999999,0.3999999999999999,0.55,0.3500000000000001,-0.050000000000000044,-0.44999999999999996,-0.8"
+    },
+    {
+      "name": "residual-plot: curved pattern present",
+      "pass": true,
+      "detail": "-0.5,-0.15000000000000002,0.1499999999999999,0.3999999999999999,0.55,0.3500000000000001,-0.050000000000000044,-0.44999999999999996,-0.8"
+    }
+  ]
+}

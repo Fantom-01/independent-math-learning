@@ -10,3 +10,6 @@
 *.log
 # Generated reading HTML embeds machine-local asset URLs. Rebuild it locally.
 foundational-volumes/**/*.html
+# Local delegated-production coordination and independent review work.
+production-review/
+DELEGATION-BRIEF.md
