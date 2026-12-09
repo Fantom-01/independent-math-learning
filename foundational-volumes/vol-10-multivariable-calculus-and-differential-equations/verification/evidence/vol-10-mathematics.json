@@ -1,0 +1,530 @@
+{
+  "summary": {
+    "volume": "vol-10",
+    "checks": 65,
+    "passed": 65,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "1.03 cross",
+      "pass": true,
+      "actual": "Matrix([\n[ 6],\n[-3],\n[ 1]])",
+      "expected": "Matrix([\n[ 6],\n[-3],\n[ 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.03 orth",
+      "pass": true,
+      "actual": "[0, 0]",
+      "expected": "[0, 0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.13 area",
+      "pass": true,
+      "actual": "54",
+      "expected": "54",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.20 triple",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.06 dist",
+      "pass": true,
+      "actual": "2*sqrt(3)/3",
+      "expected": "2*sqrt(3)/3",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "2.15 helix speed2",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.01' speed at 0",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.13 y=x path",
+      "pass": true,
+      "actual": "1/2",
+      "expected": "1/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16 y=0 path",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.worked fx(1,2)",
+      "pass": true,
+      "actual": "4 + 2*exp(2)",
+      "expected": "4 + 2*exp(2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.worked fy(1,2)",
+      "pass": true,
+      "actual": "1 + exp(2)",
+      "expected": "1 + exp(2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.worked fxy(1,2)",
+      "pass": true,
+      "actual": "2 + 3*exp(2)",
+      "expected": "2 + 3*exp(2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.05 fxy",
+      "pass": true,
+      "actual": "6*x**2*y",
+      "expected": "6*x**2*y",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.G1 fy",
+      "pass": true,
+      "actual": "-2*y",
+      "expected": "-2*y",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R1 grad",
+      "pass": true,
+      "actual": "[2, 4]",
+      "expected": "[2, 4]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.01 grad",
+      "pass": true,
+      "actual": "[8, 4]",
+      "expected": "[8, 4]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.04 chain",
+      "pass": true,
+      "actual": "t**2*exp(t) + 2*t*exp(t)",
+      "expected": "(t**2 + 2*t)*exp(t)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.16 partial",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.worked crit1",
+      "pass": true,
+      "actual": "[0, 0]",
+      "expected": "[0, 0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.15 D(0,0)",
+      "pass": true,
+      "actual": "-9",
+      "expected": "-9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.worked D(1,1)",
+      "pass": true,
+      "actual": "27",
+      "expected": "27",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.02 D",
+      "pass": true,
+      "actual": "-4",
+      "expected": "-4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.02",
+      "pass": true,
+      "actual": "4",
+      "expected": "4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G1",
+      "pass": true,
+      "actual": "1/4",
+      "expected": "1/4",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.12",
+      "pass": true,
+      "actual": "16",
+      "expected": "16",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.16",
+      "pass": true,
+      "actual": "-E + 1 + E*(-1 + E)",
+      "expected": "(-1 + E)**2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.20 area",
+      "pass": true,
+      "actual": "1/6",
+      "expected": "1/6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.01",
+      "pass": true,
+      "actual": "9*pi",
+      "expected": "9*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.13",
+      "pass": true,
+      "actual": "8*pi",
+      "expected": "8*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.15",
+      "pass": true,
+      "actual": "pi/2",
+      "expected": "pi/2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.20 radial",
+      "pass": true,
+      "actual": "pi",
+      "expected": "pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.15 circ symbolic integrand",
+      "pass": true,
+      "actual": "sin(t)**2 + cos(t)**2",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.02 work",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.16 scalar",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.worked grad",
+      "pass": true,
+      "actual": "[2*x*y + 1, x**2 - 2*y]",
+      "expected": "[2*x*y + 1, x**2 - 2*y]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.12 work",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.15 grad",
+      "pass": true,
+      "actual": "[3*x**2*y, x**3]",
+      "expected": "[3*x**2*y, x**3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.01 div",
+      "pass": true,
+      "actual": "2*x + 2*y + 2*z",
+      "expected": "2*x + 2*y + 2*z",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.18 divcurl",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.18 curl",
+      "pass": true,
+      "actual": "[y, z, x**2]",
+      "expected": "[y, z, x**2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.18 divcurl2",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.04 flux",
+      "pass": true,
+      "actual": "pi",
+      "expected": "pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.G1 area",
+      "pass": true,
+      "actual": "2*pi",
+      "expected": "2*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.worked resid",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.worked sinh resid",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.15 resid",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.18 at t=2",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1 roots",
+      "pass": true,
+      "actual": "[1, 2]",
+      "expected": "[1, 2]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1 resid",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.G1 ICs",
+      "pass": true,
+      "actual": "[0, 3]",
+      "expected": "[0, 3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.worked resonance resid",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.worked damped resid",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.03 det",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.03 trace",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.17 det",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.17 trace",
+      "pass": true,
+      "actual": "-2",
+      "expected": "-2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.15 sol x",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.01 euler",
+      "pass": true,
+      "actual": "2.4",
+      "expected": "2.4",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "16.G1 euler2",
+      "pass": true,
+      "actual": "0.5625",
+      "expected": "0.5625",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "16.15 euler h.25 t1",
+      "pass": true,
+      "actual": "0.31640625",
+      "expected": "0.31640625",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "16.16 rk4 step",
+      "pass": true,
+      "actual": "0.6067708333333333",
+      "expected": "0.60677",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "16.05 R(-1)",
+      "pass": true,
+      "actual": "3/8",
+      "expected": "3/8",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "16.10 R(-10)",
+      "pass": true,
+      "actual": "291",
+      "expected": "291",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "16.20 richardson",
+      "pass": true,
+      "actual": "0.3828125",
+      "expected": "0.3828125",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "16.15 order1 empirical",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "ratio=2.290",
+      "tol": null
+    }
+  ]
+}

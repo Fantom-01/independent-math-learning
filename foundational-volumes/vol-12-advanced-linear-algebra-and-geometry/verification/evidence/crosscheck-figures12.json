@@ -1,0 +1,71 @@
+{
+  "checks": 13,
+  "failures": 0,
+  "results": [
+    {
+      "name": "kernel-image:line-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quadratic-levels:parallel-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quadratic-levels:hyperbola-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gram-schmidt:v2-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gram-schmidt:w2-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "eigenvector:semiaxes-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spectral:Q-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spectral:principal-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "jordan:N-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "weyr:dims-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "least-squares:b-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homogeneous:ray-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homogeneous:one-ray-label",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

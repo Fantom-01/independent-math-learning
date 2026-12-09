@@ -1,0 +1,76 @@
+{
+  "checks": 14,
+  "failures": 0,
+  "results": [
+    {
+      "name": "helix:x-minus-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "helix:x-plus-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "helix:z2pi-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "iterated-volume:bars-both-panels",
+      "pass": true,
+      "detail": "rects=10"
+    },
+    {
+      "name": "iterated-volume:labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "polar:annular-cells-filled",
+      "pass": true,
+      "detail": "fills=2"
+    },
+    {
+      "name": "polar:dA-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spherical:patch-filled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spherical:latitude-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "work:two-leg-path-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "flux:normal-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hemisphere:pole-label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "logistic:equilibrium-labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "phase:three-panels-labelled",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

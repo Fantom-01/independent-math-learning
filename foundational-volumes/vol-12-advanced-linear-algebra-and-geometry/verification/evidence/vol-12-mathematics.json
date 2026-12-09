@@ -1,0 +1,426 @@
+{
+  "summary": {
+    "volume": "vol-12",
+    "checks": 52,
+    "passed": 52,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "1.R1 solve",
+      "pass": true,
+      "actual": "[{x: 2, y: 1}]",
+      "expected": "[{x: 2, y: 1}]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R2 coords (3,1)",
+      "pass": true,
+      "actual": "Matrix([\n[2],\n[1]])",
+      "expected": "Matrix([\n[2],\n[1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.G1 coords (1,0)",
+      "pass": true,
+      "actual": "Matrix([\n[1/2],\n[1/2]])",
+      "expected": "Matrix([\n[1/2],\n[1/2]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.13 coords (2,2)",
+      "pass": true,
+      "actual": "Matrix([\n[2],\n[0]])",
+      "expected": "Matrix([\n[2],\n[0]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.20 exchange basis det",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.R1 columns",
+      "pass": true,
+      "actual": "[Matrix([\n[2],\n[1]]), Matrix([\n[-1],\n[ 0]])]",
+      "expected": "[Matrix([\n[2],\n[1]]), Matrix([\n[-1],\n[ 0]])]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.15 rank",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.16 composition",
+      "pass": true,
+      "actual": "Matrix([\n[3],\n[0]])",
+      "expected": "Matrix([\n[3],\n[0]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.04 P inverse",
+      "pass": true,
+      "actual": "Matrix([\n[1, 0],\n[0, 1]])",
+      "expected": "Matrix([\n[1, 0],\n[0, 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.worked similar",
+      "pass": true,
+      "actual": "Matrix([\n[1, 2],\n[0, 1]])",
+      "expected": "Matrix([\n[1, 2],\n[0, 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.20 swap similar",
+      "pass": true,
+      "actual": "Matrix([\n[1,  0],\n[0, -1]])",
+      "expected": "Matrix([\n[1,  0],\n[0, -1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.12 trace",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.15 dual basis",
+      "pass": true,
+      "actual": "[1.0, 0.0, 0.0, 1.0]",
+      "expected": "[1, 0, 0, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.worked Tstar action",
+      "pass": true,
+      "actual": "Matrix([\n[10],\n[-3]])",
+      "expected": "Matrix([\n[10],\n[-3]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.worked Q=A-form",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.15 completing",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.04 polarisation",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.G1 complex orth",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.worked GS",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.12 Fourier",
+      "pass": true,
+      "actual": "-2*pi",
+      "expected": "-2*pi",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.01 conjT",
+      "pass": true,
+      "actual": "Matrix([\n[ 1, 0],\n[-I, 2]])",
+      "expected": "Matrix([\n[ 1, 0],\n[-I, 2]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.worked LSQ coeffs",
+      "pass": true,
+      "actual": "Matrix([\n[9/10],\n[9/10]])",
+      "expected": "Matrix([\n[9/10],\n[9/10]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.worked residual orth 1s",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.worked residual orth t",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.18 shift nonnormal",
+      "pass": true,
+      "actual": "Matrix([\n[-1, 0],\n[ 0, 1]])",
+      "expected": "Matrix([\n[-1, 0],\n[ 0, 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.01 charpoly",
+      "pass": true,
+      "actual": "lam**2 - 4*lam + 3",
+      "expected": "lam**2 - 4*lam + 3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.15 eigen",
+      "pass": true,
+      "actual": "Matrix([\n[ 1],\n[-1]])",
+      "expected": "Matrix([\n[ 1],\n[-1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.12 An n=1",
+      "pass": true,
+      "actual": "Matrix([\n[2],\n[1]])",
+      "expected": "Matrix([\n[2],\n[1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.12 An n=2 formula",
+      "pass": true,
+      "actual": "(5, 4)",
+      "expected": "(5, 4)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G1 CH",
+      "pass": true,
+      "actual": "Matrix([\n[0, 0],\n[0, 0]])",
+      "expected": "Matrix([\n[0, 0],\n[0, 0]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.worked shear N2",
+      "pass": true,
+      "actual": "Matrix([\n[0, 0],\n[0, 0]])",
+      "expected": "Matrix([\n[0, 0],\n[0, 0]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.worked shear N nonzero",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.13 inverse",
+      "pass": true,
+      "actual": "Matrix([\n[1, 0],\n[0, 1]])",
+      "expected": "Matrix([\n[1, 0],\n[0, 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.14 companion char",
+      "pass": true,
+      "actual": "lam**2 - 3*lam + 2",
+      "expected": "lam**2 - 3*lam + 2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.04 orth diag",
+      "pass": true,
+      "actual": "Matrix([\n[3, 0],\n[0, 1]])",
+      "expected": "Matrix([\n[3, 0],\n[0, 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.03 Hermitian",
+      "pass": true,
+      "actual": "Matrix([\n[ 2, I],\n[-I, 3]])",
+      "expected": "Matrix([\n[ 2, I],\n[-I, 3]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.G2 hermitian char",
+      "pass": true,
+      "actual": "lam**2 - 5*lam + 5",
+      "expected": "lam**2 - 5*lam + 5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.G2 roots real",
+      "pass": true,
+      "actual": "2.23606797749979",
+      "expected": "2.23606797749979",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "12.G1 triangular char",
+      "pass": true,
+      "actual": "lam**2 - 5*lam + 6",
+      "expected": "lam**2 - 5*lam + 6",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.01 invariance",
+      "pass": true,
+      "actual": "Matrix([\n[1],\n[0]])",
+      "expected": "Matrix([\n[1],\n[0]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.13 shear^7",
+      "pass": true,
+      "actual": "Matrix([\n[1, 7],\n[0, 1]])",
+      "expected": "Matrix([\n[1, 7],\n[0, 1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.02 nilpotency",
+      "pass": true,
+      "actual": "Matrix([\n[0, 0],\n[0, 0]])",
+      "expected": "Matrix([\n[0, 0],\n[0, 0]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.14 rotation companion char",
+      "pass": true,
+      "actual": "lam**2 + 1",
+      "expected": "lam**2 + 1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.05 outer coefficients",
+      "pass": true,
+      "actual": "Matrix([\n[3, 4],\n[6, 8]])",
+      "expected": "Matrix([\n[3, 4],\n[6, 8]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.08 impure rank2",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.20 det formula",
+      "pass": true,
+      "actual": "46656",
+      "expected": "46656",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.02 dims",
+      "pass": true,
+      "actual": "(6, 3)",
+      "expected": "(6, 3)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.13 infinity point",
+      "pass": true,
+      "actual": "[0, 0]",
+      "expected": "[0, 0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.03 rotation det",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.worked SVD diag",
+      "pass": true,
+      "actual": "Matrix([\n[3,  0],\n[0, -1]])",
+      "expected": "Matrix([\n[3,  0],\n[0, -1]])",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.16 rotation centre",
+      "pass": true,
+      "actual": "[{x: 1/2, y: 1/2}]",
+      "expected": "[{x: 1/2, y: 1/2}]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.15 ellipse square",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    }
+  ]
+}

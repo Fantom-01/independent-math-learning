@@ -1,0 +1,467 @@
+{
+  "tool": "vol-10 independent cross-check (reviewer)",
+  "assertions": 92,
+  "failures": [],
+  "results": [
+    {
+      "name": "1.16:no-intersection",
+      "pass": true,
+      "detail": "s=2,t=1 fails first component 2=0"
+    },
+    {
+      "name": "1.16:components",
+      "pass": true,
+      "detail": "second forces s=2, third t=1, first 2!=0"
+    },
+    {
+      "name": "1.18:dot-pos-cross-0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.17:unit-normal-dist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.05:level-y0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.10:integral-defined-despite-stall",
+      "pass": true,
+      "detail": "arc=1.4789428575446053"
+    },
+    {
+      "name": "2.11:cone-grad-origin-zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.14:waist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.16:fy-at-axis-point",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.18:speeds-t1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.19:divided-coeffs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.20:r0",
+      "pass": true,
+      "detail": "[-1, 0]"
+    },
+    {
+      "name": "2.20:origin-passes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.20:tangents-distinct",
+      "pass": true,
+      "detail": "cross product of tangents = 8 != 0: node, no single tangent"
+    },
+    {
+      "name": "3.02:path-limit-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.04:sinu-over-u",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.13:quadrant-values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.16:two-lines",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.17:diag-vs-axis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.20:x0-case",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.05:mixed-equal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.11:abs-no-partial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.14:tangent-plane-zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.15:expansion",
+      "pass": true,
+      "detail": "h**2*k + 2*h**2 + 2*h*k"
+    },
+    {
+      "name": "4.15:coeff-2hk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.17:fxy00",
+      "pass": true,
+      "detail": "f_x(0,y)=-y, fxy(0,0)=-1"
+    },
+    {
+      "name": "4.17:fyx00",
+      "pass": true,
+      "detail": "f_y(x,0)=x, fyx(0,0)=1"
+    },
+    {
+      "name": "4.19:integrated-form",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.18:log-plane-coeffs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.06:grad-and-on-sphere",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.10:saddle-signs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.13:east-north",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.15:toward-origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.17:normal-tangent-dot0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.20:max-min",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.01:only-origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.05:D-xy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.08:D0-behaviours",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.17:D0-strict-min",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.20:singular-points-on-curve",
+      "pass": true,
+      "detail": "[(0, 0), (0, 0)]"
+    },
+    {
+      "name": "7.14:centroid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.18:avg-xy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.11:triangle-vs-square",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.10:disk-area",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.14:hemisphere-R2",
+      "pass": true,
+      "detail": "16.755160819145566"
+    },
+    {
+      "name": "8.18:cylindrical-jac",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.01:field-value",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.10:semicircle-works-differ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.11:missing-speed-factor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.17:endpoints",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.20:constant-field-path",
+      "pass": true,
+      "detail": "1.0"
+    },
+    {
+      "name": "10.02:py-qx-sample",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.11:clockwise-negates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.14:area-formula",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.16:curl-integral-zero",
+      "pass": true,
+      "detail": "8.84755975661523e-17"
+    },
+    {
+      "name": "10.19:flux-square-faces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.02:curl-full",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.15:div-yz-zx-xy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.17:curl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.18:div-curl-zero",
+      "pass": true,
+      "detail": "[y, z, x**2]"
+    },
+    {
+      "name": "11.12:laplacian-T",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.20:point-source-flux",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.03:curlz-general",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.07:cap-flux-2pi",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.20:cone-cap-flux",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.01:equilibria",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.08:Fy-blows-up",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.14:logistic-signs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.16:verify-substitution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.17:corrected-solution",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "13.19:sign-chart",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.20:glue-C1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.01:roots",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.04:complex-roots",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.14:underdamped-roots",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.18:te2t-solves",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.11:sin-substitution-zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.20:beats-limit-t1.0",
+      "pass": true,
+      "detail": "0.42073473948305806 vs 0.42073549240394825"
+    },
+    {
+      "name": "14.20:beats-limit-t2.0",
+      "pass": true,
+      "detail": "0.9092887188527191 vs 0.9092974268256817"
+    },
+    {
+      "name": "14.20:beats-limit-t3.0",
+      "pass": true,
+      "detail": "0.21165667894643886 vs 0.2116800120898008"
+    },
+    {
+      "name": "15.02:eigenvalues",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.05:equilibria-line",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.10:tau-neg-delta-neg-saddle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.13:stable-spiral-data",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.16:general-solution",
+      "pass": true,
+      "detail": "Matrix([[0], [0]])"
+    },
+    {
+      "name": "15.17:eigenvalues",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.20:dr2dt",
+      "pass": true,
+      "detail": "2*x**4 + 4*x**2*y**2 + 2*y**4"
+    },
+    {
+      "name": "15.11:dr2dt-positive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.14:euler-centre-norms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.19:stiff-step",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.20:richardson",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.16:rk4-err",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

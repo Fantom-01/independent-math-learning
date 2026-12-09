@@ -1,0 +1,258 @@
+{
+  "volume": "vol-11",
+  "checks": 50,
+  "passed": 50,
+  "failed": [],
+  "results": [
+    {
+      "name": "1.G2 sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.03 2^n>n n=10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.14 geom-sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.16 Bernoulli x=-0.5,n=5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.17 bracket",
+      "pass": true,
+      "detail": "1.4140625,1.421875"
+    },
+    {
+      "name": "2.12 rev-tri sample",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.01 sup(0,1)=1 not attained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.13 rational between",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.02 limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.06 N for 0.001 (1/n)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.G2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.17 block m=10",
+      "pass": true,
+      "detail": "0.6687714031754279"
+    },
+    {
+      "name": "5.17 block m=100",
+      "pass": true,
+      "detail": "0.6906534304818243"
+    },
+    {
+      "name": "5.17 block m=1000",
+      "pass": true,
+      "detail": "0.6928972430599375"
+    },
+    {
+      "name": "6.01 geom 3/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.12 telescope N=5000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.14 tail 2^-n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.alt bracket ln2",
+      "pass": true,
+      "detail": "ev=0.6930221961849509 od=0.6932721961849508"
+    },
+    {
+      "name": "6.19 root limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.13 ln-bound n=5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.13 ln-bound n=50",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.13 ln-bound n=500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.G1 delta for 1/x at 2 eps=0.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.13 thomae rational value",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.18 gap>1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.20 sin(x^2) pair",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.01 deriv at 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.16 x^2 sin(1/x) deriv0 quotient",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.G1 Rolle c=3/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.02 MVT c=1/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.worked Cauchy c=2/3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.04 bound e^x",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.04 sqrt bound",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.12 ln1.1 bracket",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.13 n=4 suffices (n+1=5)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.17 ln2 remainder bound valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.G2 e^0.1 bound",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.worked L/U n=10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.13 e^x bounds contain e-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.18 monotone gap formula n=50",
+      "pass": true,
+      "detail": "0.16"
+    },
+    {
+      "name": "14.12 sin integral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.13 x-x^2 integral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.02 3x^2 integral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.04 half-power improper",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.02 sup x^n/n = 1/n (at x=1)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.14-type bound x/(1+100x^2) <= 1/(2sqrt100)",
+      "pass": true,
+      "detail": "0.05"
+    },
+    {
+      "name": "15.10 tent area =1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.14 e^0.5 degree4",
+      "pass": true,
+      "detail": "(1.6484375, 0.00028377070012819416)"
+    },
+    {
+      "name": "16.15 ratio ->0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.01 boundary terms diverge",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "checks": 12,
+  "labels_total": 400,
+  "passed": true,
+  "results": [
+    {
+      "name": "labels-400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "16.chi-sphere-tetra",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.chi-torus-square",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.chi-octahedron",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.genus-orientable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.genus-nonorientable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.04-hausdorff-balls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.fibre",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.roots3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.disk-contraction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.G1-sup-in-euclid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.convex-segment",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

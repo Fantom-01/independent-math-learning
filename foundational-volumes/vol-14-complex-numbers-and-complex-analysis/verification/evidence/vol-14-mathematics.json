@@ -1,0 +1,82 @@
+{
+  "checks": 15,
+  "labels_total": 400,
+  "passed": true,
+  "results": [
+    {
+      "name": "labels-400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "7.01-circle-1/z",
+      "pass": true,
+      "detail": "(3.1499812372640476e-18+6.283185307179335j) vs 6.283185307179586j"
+    },
+    {
+      "name": "8.worked-e",
+      "pass": true,
+      "detail": "(-3.5952144039619327e-16+17.079468445347146j) vs 17.079468445347132j"
+    },
+    {
+      "name": "11.res-at-i",
+      "pass": true,
+      "detail": "(5.779305799116091e-17-4.597017211338539e-17j) vs 0"
+    },
+    {
+      "name": "11.small-res-0",
+      "pass": true,
+      "detail": "(-2.5916497680550377e-16-6.283185307179573j) vs (-0-6.283185307179586j)"
+    },
+    {
+      "name": "11.15-sin/z2",
+      "pass": true,
+      "detail": "(3.727199077803098e-17+6.283185307179596j) vs 6.283185307179586j"
+    },
+    {
+      "name": "15.f'/f-z2-1",
+      "pass": true,
+      "detail": "(-5.356975171615097e-17+12.566370614359165j) vs 12.566370614359172j"
+    },
+    {
+      "name": "4.Log(1+i)",
+      "pass": true,
+      "detail": "(0.3465735902799727+0.7853981633974483j) vs (0.34657359027997264+0.7853981633974483j)"
+    },
+    {
+      "name": "5.ii-principal",
+      "pass": true,
+      "detail": "(0.20787957635076193+0j) vs 0.20787957635076193"
+    },
+    {
+      "name": "5.sin-zeros",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.cos-i",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.pi-simpson",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.cos-simpson",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.rouche-example",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.cayley-sampled",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

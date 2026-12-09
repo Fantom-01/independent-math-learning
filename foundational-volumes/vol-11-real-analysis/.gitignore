@@ -1,0 +1,8 @@
+# Local build and review artifacts
+.venv/
+node_modules/
+real-analysis.html
+review/
+build-audit.json
+pdf-audit.json
+mathematics-audit.json

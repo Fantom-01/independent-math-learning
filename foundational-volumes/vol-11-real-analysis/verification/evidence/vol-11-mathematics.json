@@ -1,0 +1,87 @@
+{
+  "checks": 16,
+  "labels_total": 400,
+  "passed": true,
+  "results": [
+    {
+      "name": "labels-400",
+      "pass": true,
+      "detail": "400"
+    },
+    {
+      "name": "2.17-bracket",
+      "pass": true,
+      "detail": "[1.4140625,1.421875]"
+    },
+    {
+      "name": "4-worked-limit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.01-geom",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.12-telescope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.alt-bracket",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.G2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.04-sqrt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.13-degree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.12-sin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.13-area",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.13-bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.04-improper-half",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.02-sup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.14-ehalf",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.harmonic",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

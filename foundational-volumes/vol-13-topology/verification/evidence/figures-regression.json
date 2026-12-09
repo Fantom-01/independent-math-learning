@@ -1,0 +1,241 @@
+{
+  "figures": 23,
+  "passed": 23,
+  "failures": [],
+  "results": [
+    {
+      "id": "basis-boxes",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "compact-cover-2d",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "compact-cover-2d-b",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "connected-separated",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "connected-sum",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "covering-map",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "curves-function-space",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "disk-homotopy",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "function-space",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "hausdorff-separation",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "line-with-two-origins",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "metric-balls-13",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "mobius-strip",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "open-closed-disk2",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "open-disk",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "path-homotopy",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "product-topology",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "quotient-circle",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "sorgenfrey-warning",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "subspace-topology",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "torus-quotient",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "wedge-circles",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "wedge-two-circles",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    }
+  ]
+}

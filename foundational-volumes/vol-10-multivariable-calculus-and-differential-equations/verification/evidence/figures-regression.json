@@ -1,0 +1,531 @@
+{
+  "checks": 105,
+  "failures": 0,
+  "results": [
+    {
+      "name": "figures:count-32",
+      "pass": true,
+      "detail": "got 32"
+    },
+    {
+      "name": "centre-vs-spiral:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "centre-vs-spiral:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "centre-vs-spiral:nontrivial",
+      "pass": true,
+      "detail": "len=9646"
+    },
+    {
+      "name": "circulation-hole:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "circulation-hole:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "circulation-hole:nontrivial",
+      "pass": true,
+      "detail": "len=4745"
+    },
+    {
+      "name": "cross-product-area:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cross-product-area:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cross-product-area:nontrivial",
+      "pass": true,
+      "detail": "len=3682"
+    },
+    {
+      "name": "decay-equilibrium:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "decay-equilibrium:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "decay-equilibrium:nontrivial",
+      "pass": true,
+      "detail": "len=27166"
+    },
+    {
+      "name": "direction-field-logistic:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "direction-field-logistic:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "direction-field-logistic:nontrivial",
+      "pass": true,
+      "detail": "len=31575"
+    },
+    {
+      "name": "divergence-ball:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "divergence-ball:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "divergence-ball:nontrivial",
+      "pass": true,
+      "detail": "len=2585"
+    },
+    {
+      "name": "dot-product-projection:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dot-product-projection:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dot-product-projection:nontrivial",
+      "pass": true,
+      "detail": "len=4266"
+    },
+    {
+      "name": "double-integral-region:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "double-integral-region:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "double-integral-region:nontrivial",
+      "pass": true,
+      "detail": "len=4315"
+    },
+    {
+      "name": "euler-stability:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "euler-stability:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "euler-stability:nontrivial",
+      "pass": true,
+      "detail": "len=10111"
+    },
+    {
+      "name": "flux-surface:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "flux-surface:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "flux-surface:nontrivial",
+      "pass": true,
+      "detail": "len=8211"
+    },
+    {
+      "name": "gradient-field:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gradient-field:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gradient-field:nontrivial",
+      "pass": true,
+      "detail": "len=11940"
+    },
+    {
+      "name": "green-theorem:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "green-theorem:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "green-theorem:nontrivial",
+      "pass": true,
+      "detail": "len=4815"
+    },
+    {
+      "name": "helix-curve:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "helix-curve:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "helix-curve:nontrivial",
+      "pass": true,
+      "detail": "len=3876"
+    },
+    {
+      "name": "hemisphere-param:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hemisphere-param:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hemisphere-param:nontrivial",
+      "pass": true,
+      "detail": "len=3744"
+    },
+    {
+      "name": "hessian-classification:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hessian-classification:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hessian-classification:nontrivial",
+      "pass": true,
+      "detail": "len=4518"
+    },
+    {
+      "name": "iterated-volume:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "iterated-volume:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "iterated-volume:nontrivial",
+      "pass": true,
+      "detail": "len=2255"
+    },
+    {
+      "name": "lagrange-tangent:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lagrange-tangent:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lagrange-tangent:nontrivial",
+      "pass": true,
+      "detail": "len=9313"
+    },
+    {
+      "name": "level-curves-bowl:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "level-curves-bowl:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "level-curves-bowl:nontrivial",
+      "pass": true,
+      "detail": "len=9619"
+    },
+    {
+      "name": "level-normal:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "level-normal:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "level-normal:nontrivial",
+      "pass": true,
+      "detail": "len=8901"
+    },
+    {
+      "name": "partials-vs-continuity:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "partials-vs-continuity:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "partials-vs-continuity:nontrivial",
+      "pass": true,
+      "detail": "len=3441"
+    },
+    {
+      "name": "paths-disagree:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "paths-disagree:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "paths-disagree:nontrivial",
+      "pass": true,
+      "detail": "len=3494"
+    },
+    {
+      "name": "phase-portraits:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "phase-portraits:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "phase-portraits:nontrivial",
+      "pass": true,
+      "detail": "len=11321"
+    },
+    {
+      "name": "polar-jacobian:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "polar-jacobian:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "polar-jacobian:nontrivial",
+      "pass": true,
+      "detail": "len=1924"
+    },
+    {
+      "name": "resonance-growth:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resonance-growth:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resonance-growth:nontrivial",
+      "pass": true,
+      "detail": "len=23206"
+    },
+    {
+      "name": "rk4-steps:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rk4-steps:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rk4-steps:nontrivial",
+      "pass": true,
+      "detail": "len=8050"
+    },
+    {
+      "name": "rotation-field:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rotation-field:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rotation-field:nontrivial",
+      "pass": true,
+      "detail": "len=10441"
+    },
+    {
+      "name": "second-order-cases:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "second-order-cases:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "second-order-cases:nontrivial",
+      "pass": true,
+      "detail": "len=20043"
+    },
+    {
+      "name": "spherical-cell:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spherical-cell:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spherical-cell:nontrivial",
+      "pass": true,
+      "detail": "len=1662"
+    },
+    {
+      "name": "squeeze-disk:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "squeeze-disk:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "squeeze-disk:nontrivial",
+      "pass": true,
+      "detail": "len=1768"
+    },
+    {
+      "name": "stokes-orientation:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stokes-orientation:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "stokes-orientation:nontrivial",
+      "pass": true,
+      "detail": "len=1398"
+    },
+    {
+      "name": "tangent-plane:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tangent-plane:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tangent-plane:nontrivial",
+      "pass": true,
+      "detail": "len=12986"
+    },
+    {
+      "name": "work-line-integral:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "work-line-integral:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "work-line-integral:nontrivial",
+      "pass": true,
+      "detail": "len=3766"
+    },
+    {
+      "name": "squeeze-disk:label:r&lt;0.1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tangent-plane:label:(1,2)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lagrange-tangent:label:(1/2,1/2)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "polar-jacobian:label:dA = r dr dθ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "divergence-ball:label:F·n = R",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "resonance-growth:label:y=sin t − (t/2)cos t",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "euler-stability:label:h=2.5 (1, −1.5, 2.25)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rk4-steps:label:RK4 circles",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

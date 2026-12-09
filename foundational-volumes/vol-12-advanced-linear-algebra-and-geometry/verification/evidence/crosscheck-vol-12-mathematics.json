@@ -1,0 +1,542 @@
+{
+  "tool": "vol-12 independent cross-check (reviewer)",
+  "assertions": 107,
+  "failures": [],
+  "results": [
+    {
+      "name": "1.06:axes-not-subspace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.12:degree-closure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.14:even-closure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.17:F2-self-inverse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.20:R-dependence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.20:Q-relation-only-trivial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.01:dependent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.04:relation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.12:basis-solution-space",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.14:shift-escapes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.15:F2-relation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.17:dim2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.19:poly-coeffs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.20:exchange-coords",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.02:nonlinear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.06:affine-not-linear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.10:nonlinear-pair",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.12:rotation-det-kernel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.14:trace-kernel-basis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.17:fibre-direction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3.20:shift-misses-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.12/direct-similarity-value",
+      "pass": true,
+      "detail": "Matrix([[1, 3], [0, -2]])"
+    },
+    {
+      "name": "ch3-formula:correct-matches-direct",
+      "pass": true,
+      "detail": "Matrix([[1, 3], [0, -2]]) vs Matrix([[1, 3], [0, -2]])"
+    },
+    {
+      "name": "ch3-formula:printed-preview-differs",
+      "pass": true,
+      "detail": "old=Matrix([[1, 3], [2, 4]]) direct=Matrix([[1, 3], [0, -2]])"
+    },
+    {
+      "name": "4.08:corrected-direction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.10:trace-det-not-sufficient",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.14:swap-own-inverse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.13:coords",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.20:Qinv-A-Q",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.04:xy-not-linear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.12:annihilator-line",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.14:ev-matrix-identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.17:ker-dual-dim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.01:matrix-entries",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.05:Q21",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.10:semidefinite-zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.11:congruence-not-similarity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.15:completing-square",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.18:scaling-congruence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.20:skew-vAv-zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.05:CS-equality",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.10:inner-vs-bilinear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.12:fourier-integral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.14:gs-w2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.17:linear-first",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.18:bessel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.20:re-identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.01:conj-transpose",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.07:transpose-fails-nonorthonormal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.07:TB-by-basis-images",
+      "pass": true,
+      "detail": "Matrix([[2, -1], [0, 3]])"
+    },
+    {
+      "name": "8.09:AtA-kernel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.11:inv-ne-transpose",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.13:fourier-coeff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.16:hadamard-unitary",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.18:shift-not-normal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.04:shear-geom",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.12:powers-expansion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.14:geom-mult",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.16:triangular-char",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.18:inverse-eigenvalues",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.19:transpose-char-same",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.04:trace-det-from-char",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.16:rotation-no-real-degree1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.16:offdiag-never-zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.18:companion-min-degree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.10:min-ne-char-I",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.04:orth-diag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.15:QtQ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.16:A2-entry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.13:eigenvalues-4-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.18:rotation-unitary-normal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.10:nonsym-diagonalisable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.01:invariant-e1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.11:invariant-not-eigenspace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.06:block-char-product",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.14:companion-char",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.19:image-invariant-sample",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.16:weyr-dims-2-3-4",
+      "pass": true,
+      "detail": "[0, 2, 3, 4, 4]"
+    },
+    {
+      "name": "13.16:weyr-increments",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.03/13.19:eigenspace-dims",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13-chain:N-direction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.12:exp-jordan-block-form",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.13:shear-powers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.17:max-block-minimal-exp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "13.20:real-block-char",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.08:coeff-rank2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.11:sum-vs-product",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.12/14.20:kronecker",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.16:pure-rank1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.17:trace-rank-one",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.18:wedge-dim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.03:dehomogenise",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.07:affine-sum1-origin-shift",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.14:angle-45",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.15:affine-point",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.16:dehomogenise2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.20:chart-line",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15-fig:ray-through-chart-point",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15-fig:old-endpoint-off-ray",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.03/16.19:rotation-det",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.17:sheet-traces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.10:degenerate-lines",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.16:rotation-centre",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.18:infinity-point",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7-fig:gs-foot-and-residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9-fig:ellipse-semiaxes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "16.20:rotatory-reflection-det",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

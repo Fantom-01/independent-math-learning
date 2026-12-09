@@ -1,0 +1,526 @@
+{
+  "checks": 104,
+  "failures": 0,
+  "results": [
+    {
+      "name": "figures:count-32",
+      "pass": true,
+      "detail": "got 32"
+    },
+    {
+      "name": "adjoint-geometry:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "adjoint-geometry:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "adjoint-geometry:nontrivial",
+      "pass": true,
+      "detail": "len=1072"
+    },
+    {
+      "name": "affine-projective:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "affine-projective:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "affine-projective:nontrivial",
+      "pass": true,
+      "detail": "len=1049"
+    },
+    {
+      "name": "annihilation-ladder:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annihilation-ladder:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annihilation-ladder:nontrivial",
+      "pass": true,
+      "detail": "len=1281"
+    },
+    {
+      "name": "annihilator:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annihilator:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "annihilator:nontrivial",
+      "pass": true,
+      "detail": "len=13751"
+    },
+    {
+      "name": "basis-coordinates:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "basis-coordinates:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "basis-coordinates:nontrivial",
+      "pass": true,
+      "detail": "len=4395"
+    },
+    {
+      "name": "cayley-hamilton:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cayley-hamilton:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cayley-hamilton:nontrivial",
+      "pass": true,
+      "detail": "len=8383"
+    },
+    {
+      "name": "change-of-basis:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "change-of-basis:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "change-of-basis:nontrivial",
+      "pass": true,
+      "detail": "len=3454"
+    },
+    {
+      "name": "completing-square:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "completing-square:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "completing-square:nontrivial",
+      "pass": true,
+      "detail": "len=12743"
+    },
+    {
+      "name": "conic-types:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "conic-types:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "conic-types:nontrivial",
+      "pass": true,
+      "detail": "len=30828"
+    },
+    {
+      "name": "dual-basis:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dual-basis:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dual-basis:nontrivial",
+      "pass": true,
+      "detail": "len=13316"
+    },
+    {
+      "name": "eigenvector-basis:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "eigenvector-basis:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "eigenvector-basis:nontrivial",
+      "pass": true,
+      "detail": "len=5297"
+    },
+    {
+      "name": "fibres-projection:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fibres-projection:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fibres-projection:nontrivial",
+      "pass": true,
+      "detail": "len=1258"
+    },
+    {
+      "name": "flag-subspaces:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "flag-subspaces:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "flag-subspaces:nontrivial",
+      "pass": true,
+      "detail": "len=825"
+    },
+    {
+      "name": "gram-schmidt:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gram-schmidt:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gram-schmidt:nontrivial",
+      "pass": true,
+      "detail": "len=2979"
+    },
+    {
+      "name": "homogeneous-chart:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homogeneous-chart:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homogeneous-chart:nontrivial",
+      "pass": true,
+      "detail": "len=1308"
+    },
+    {
+      "name": "inertia-signs:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "inertia-signs:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "inertia-signs:nontrivial",
+      "pass": true,
+      "detail": "len=1906"
+    },
+    {
+      "name": "isometry-types:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "isometry-types:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "isometry-types:nontrivial",
+      "pass": true,
+      "detail": "len=2560"
+    },
+    {
+      "name": "jordan-chains:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "jordan-chains:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "jordan-chains:nontrivial",
+      "pass": true,
+      "detail": "len=2618"
+    },
+    {
+      "name": "kernel-image:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kernel-image:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "kernel-image:nontrivial",
+      "pass": true,
+      "detail": "len=913"
+    },
+    {
+      "name": "least-squares-projection:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "least-squares-projection:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "least-squares-projection:nontrivial",
+      "pass": true,
+      "detail": "len=1470"
+    },
+    {
+      "name": "orthogonal-complement:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "orthogonal-complement:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "orthogonal-complement:nontrivial",
+      "pass": true,
+      "detail": "len=1455"
+    },
+    {
+      "name": "quadratic-levels:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quadratic-levels:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quadratic-levels:nontrivial",
+      "pass": true,
+      "detail": "len=27801"
+    },
+    {
+      "name": "shear-failure:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shear-failure:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shear-failure:nontrivial",
+      "pass": true,
+      "detail": "len=9833"
+    },
+    {
+      "name": "shift-polynomials:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shift-polynomials:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shift-polynomials:nontrivial",
+      "pass": true,
+      "detail": "len=2429"
+    },
+    {
+      "name": "span-plane:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "span-plane:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "span-plane:nontrivial",
+      "pass": true,
+      "detail": "len=1174"
+    },
+    {
+      "name": "spectral-ellipse:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spectral-ellipse:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spectral-ellipse:nontrivial",
+      "pass": true,
+      "detail": "len=5293"
+    },
+    {
+      "name": "subspace-plane:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "subspace-plane:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "subspace-plane:nontrivial",
+      "pass": true,
+      "detail": "len=1288"
+    },
+    {
+      "name": "symmetric-exterior:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "symmetric-exterior:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "symmetric-exterior:nontrivial",
+      "pass": true,
+      "detail": "len=1554"
+    },
+    {
+      "name": "tensor-basis:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tensor-basis:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tensor-basis:nontrivial",
+      "pass": true,
+      "detail": "len=1380"
+    },
+    {
+      "name": "transition-directions:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "transition-directions:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "transition-directions:nontrivial",
+      "pass": true,
+      "detail": "len=1476"
+    },
+    {
+      "name": "triangularisation:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "triangularisation:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "triangularisation:nontrivial",
+      "pass": true,
+      "detail": "len=1038"
+    },
+    {
+      "name": "weyr-counting:renders-svg",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "weyr-counting:not-missing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "weyr-counting:nontrivial",
+      "pass": true,
+      "detail": "len=817"
+    },
+    {
+      "name": "basis-coordinates:label:(3,1)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fibres-projection:label:T(x,y,z)=(x,y)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tensor-basis:label:e1⊗e1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "spectral-ellipse:label:Q rotates to axes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cayley-hamilton:label:p(λ)=λ²−1:  p(A)=A²−I=0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "homogeneous-chart:label:one ray = one projective point",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "isometry-types:label:four plane isometry types",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

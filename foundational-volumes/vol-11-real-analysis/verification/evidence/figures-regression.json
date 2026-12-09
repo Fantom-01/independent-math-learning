@@ -1,0 +1,273 @@
+{
+  "figures": 26,
+  "passed": 26,
+  "failures": [],
+  "results": [
+    {
+      "id": "alternating-series",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "cantor-schematic",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "cauchy-clustering",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "compact-cover",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "continuity-epsilon-delta",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "corner-nondifferentiable",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "discontinuity-types",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "extreme-value",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "geometric-partial-sums",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "integrable-jump",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "integral-function",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "mean-value-theorem",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "metric-balls",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "nested-intervals",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "open-closed-intervals",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "oscillating-sequence",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "power-series-disk",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "quantifier-band",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "riemann-rectangles",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "sequence-convergence",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "subsequence-picture",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "sup-inf-interval",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "taylor-approximations",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "uniform-continuity",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "weierstrass-spikes",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "xn-uniform",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    }
+  ]
+}

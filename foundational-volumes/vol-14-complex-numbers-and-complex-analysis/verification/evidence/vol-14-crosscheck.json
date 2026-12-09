@@ -1,0 +1,223 @@
+{
+  "volume": "vol-14",
+  "checks": 43,
+  "passed": 43,
+  "failed": [],
+  "results": [
+    {
+      "name": "1.R1 product",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.worked division",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1.18 roots",
+      "pass": true,
+      "detail": "[-sqrt(2) + I, sqrt(2) + I]"
+    },
+    {
+      "name": "2.12 (1+i)^20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.04 cube roots of 8 sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "2.16 roots unity sum n=6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.09 log correction -2\u03c0i",
+      "pass": true,
+      "detail": "((2.465190328815662e-32-1.5707963267948968j), (-1.0146536357569526e-17+4.71238898038469j))"
+    },
+    {
+      "name": "4.G2 Log(e^{2\u03c0i})=0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "4.20 exp surjective sample",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.worked cos(i)=cosh1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.worked sin(i)=i sinh1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.03 cos zeros real",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.06 cosh zeros",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5.20 z^z principal numeric",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.G1 CR z^2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6.12 CR exp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "6 conj CR fails",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.worked \u222edz/z=2\u03c0i",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.02 \u222ez^2 dz=0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "7.04 clockwise -2\u03c0i",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.worked \u222ee^z/(z-1)=2\u03c0ie",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8.03 \u222e1/(z^2+1)=0 on |z|=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.02 1/(2-z) coeff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "9.06 f^(n)(0)=n! for 1/(1-z) n=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10.worked Res 1/(z(z-1)) at 0 = -1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.02 Res 1/(z^2+1) at i = -i/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.16 Res e^z/z^3 at 0 = 1/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.19 Res e^{1/z} at 0 = 1 (coeff of w^1 in exp(w))",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.13 Res z/(z-1)^2 at 1 = 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "11.15 Res sin(z)/z^2 = 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.worked \u222bdx/(x\u00b2+1)=\u03c0 (sympy exact)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.12 \u222bdx/(x\u00b2+1)\u00b2=\u03c0/2 (sympy exact)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.06 \u222bsinx/x=\u03c0 (sympy exact)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.05 keyhole a=1/2 value \u03c0 (sympy exact)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.16 \u222bdx/(x\u2074+1)=\u03c0/\u221a2 (sympy exact)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "12.17-indentation PV imag = +\u03c0",
+      "pass": true,
+      "detail": "3.141592653589793"
+    },
+    {
+      "name": "13.09 leading dominance R=10 deg3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.worked Cayley |w|<1 iff Im>0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "14.07 cross-ratio invariant",
+      "pass": true,
+      "detail": "((0.11125192867686066+0.26199399961105785j), (0.11125192867686065+0.2619939996110578j))"
+    },
+    {
+      "name": "14.12 right half-plane modulus",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15.worked z^3+10z winding=1",
+      "pass": true,
+      "detail": "1.0000000000000002"
+    },
+    {
+      "name": "15.04 z^4+5z^2+1 winding=2 on |z|=1",
+      "pass": true,
+      "detail": "2.0000000000000004"
+    },
+    {
+      "name": "15.12 z^4-5z^2+4 winding=2 on |z|=1.5",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

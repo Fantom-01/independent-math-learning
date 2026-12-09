@@ -1,0 +1,222 @@
+{
+  "figures": 21,
+  "passed": 21,
+  "failures": [],
+  "results": [
+    {
+      "id": "argument-principle",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "branch-cut",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "cauchy-circle",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "closing-contour",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "complex-plane-points",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "conformal-z2",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "contour-circle",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "contour-rectangle",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "essential-singularity",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "exp-grid",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "exp-grid-taylor",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "laurent-annulus",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "log-strip",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "mobius-circles",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "plane-transformations",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "polar-form",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "residue-winding",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "riemann-sphere",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "roots-of-unity",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true,
+        "landmark": true
+      }
+    },
+    {
+      "id": "sphere-chart",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    },
+    {
+      "id": "zeros-inside-preview",
+      "pass": true,
+      "checks": {
+        "renders": true,
+        "notPlaceholder": true,
+        "hasTitle": true,
+        "pathsOrShapes": true
+      }
+    }
+  ]
+}

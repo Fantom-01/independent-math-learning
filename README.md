@@ -22,22 +22,19 @@ The PDFs are self-contained. Each has a cover, clickable contents, bookmarks, an
 | 07 | [Calculus](foundational-volumes/vol-07-calculus/) | [Read / download](foundational-volumes/vol-07-calculus/calculus.pdf) | 130 | 400 |
 | 08 | [Abstract Algebra: Groups, Rings, and Fields](foundational-volumes/vol-08-abstract-algebra/) | [Read / download](foundational-volumes/vol-08-abstract-algebra/abstract-algebra.pdf) | 110 | 400 |
 | 09 | [Numerical Methods and Optimisation](foundational-volumes/vol-09-numerical-methods-and-optimisation/) | [Read / download](foundational-volumes/vol-09-numerical-methods-and-optimisation/numerical-methods.pdf) | 111 | 400 |
+| 10 | [Multivariable Calculus and Differential Equations](foundational-volumes/vol-10-multivariable-calculus-and-differential-equations/) | [Read / download](foundational-volumes/vol-10-multivariable-calculus-and-differential-equations/multivariable.pdf) | 111 | 400 |
+| 11 | [Real Analysis](foundational-volumes/vol-11-real-analysis/) | [Read / download](foundational-volumes/vol-11-real-analysis/real-analysis.pdf) | 98 | 400 |
+| 12 | [Advanced Linear Algebra and Geometry](foundational-volumes/vol-12-advanced-linear-algebra-and-geometry/) | [Read / download](foundational-volumes/vol-12-advanced-linear-algebra-and-geometry/advanced-linear-algebra.pdf) | 109 | 400 |
+| 13 | [Topology](foundational-volumes/vol-13-topology/) | [Read / download](foundational-volumes/vol-13-topology/topology.pdf) | 95 | 400 |
+| 14 | [Complex Numbers and Complex Analysis](foundational-volumes/vol-14-complex-numbers-and-complex-analysis/) | [Read / download](foundational-volumes/vol-14-complex-numbers-and-complex-analysis/complex-analysis.pdf) | 97 | 400 |
 
 A multipart exercise counts as one indexed question. See each volume's `QUALITY-CONTROL.md` for its checks and limitations.
 
-## Planned foundation volumes
+## Foundation track complete
 
-| Volume | Working title |
-|---|---|
-| 10 | Multivariable Calculus and Differential Equations |
-| 11 | Real Analysis |
-| 12 | Advanced Linear Algebra and Geometry |
-| 13 | Topology |
-| 14 | Complex Numbers and Complex Analysis |
+All fourteen foundation volumes are written. They form a teaching route, not a strict prerequisite chain: some subjects can be studied in parallel, and complex arithmetic can be introduced before a full complex-analysis course.
 
-Later titles, numbering, and boundaries are provisional. This is a teaching route, not a strict prerequisite chain: some subjects can be studied in parallel, and complex arithmetic can be introduced before a full complex-analysis course.
-
-Planned books are listed here rather than represented by empty folders. Only Volumes 01–09 currently exist.
+The remaining planned work is the optional exploration track described below.
 
 ## Exploration track
 
@@ -59,7 +56,12 @@ independent-math-learning/
 │   ├── vol-06-probability-and-statistics/
 │   ├── vol-07-calculus/
 │   ├── vol-08-abstract-algebra/
-│   └── vol-09-numerical-methods-and-optimisation/
+│   ├── vol-09-numerical-methods-and-optimisation/
+│   ├── vol-10-multivariable-calculus-and-differential-equations/
+│   ├── vol-11-real-analysis/
+│   ├── vol-12-advanced-linear-algebra-and-geometry/
+│   ├── vol-13-topology/
+│   └── vol-14-complex-numbers-and-complex-analysis/
 └── exploration-volumes/
     └── README.md
 ```
