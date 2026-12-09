@@ -1,0 +1,225 @@
+{
+  "summary": {
+    "checks": 43,
+    "passed": 43,
+    "failed": 0,
+    "failures": []
+  },
+  "results": [
+    {
+      "name": "cancellation: stable at x=0 is 1",
+      "pass": true,
+      "detail": "0.9994285714285716"
+    },
+    {
+      "name": "cancellation: stable at x=16 is 0.123",
+      "pass": true,
+      "detail": "0.12320000000000016"
+    },
+    {
+      "name": "extrapolation x^2: through (0,0)",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "extrapolation x^2: through (2,4)",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "extrapolation 2x: through (0,0)",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "extrapolation 2x: through (2,4)",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "extrapolation -2x+2x^2: through (0,0)",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "extrapolation -2x+2x^2: through (2,4)",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "trapezoid-panels: Simpson at 0.5",
+      "pass": true,
+      "detail": "0.13870967741935522"
+    },
+    {
+      "name": "trapezoid-panels: Simpson at 1.5",
+      "pass": true,
+      "detail": "1.2483870967741932"
+    },
+    {
+      "name": "trapezoid-panels: Simpson at 2.5",
+      "pass": true,
+      "detail": "3.470967741935484"
+    },
+    {
+      "name": "jacobi: 6 dots (5 iterates + solution)",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "jacobi: point (1.5,2.3333)",
+      "pass": true,
+      "detail": "[[1.500032895169673,2.3333],[0.9167252200686851,1.8333],[1.041726864827169,2.0278],[0.9931262253450702,1.9861],[1.003526362188976,2.0023],[1.0000263161357388,2]]"
+    },
+    {
+      "name": "jacobi: point (0.9167,1.8333)",
+      "pass": true,
+      "detail": "[[1.500032895169673,2.3333],[0.9167252200686851,1.8333],[1.041726864827169,2.0278],[0.9931262253450702,1.9861],[1.003526362188976,2.0023],[1.0000263161357388,2]]"
+    },
+    {
+      "name": "jacobi: point (1.0417,2.0278)",
+      "pass": true,
+      "detail": "[[1.500032895169673,2.3333],[0.9167252200686851,1.8333],[1.041726864827169,2.0278],[0.9931262253450702,1.9861],[1.003526362188976,2.0023],[1.0000263161357388,2]]"
+    },
+    {
+      "name": "jacobi: point (0.9931,1.9861)",
+      "pass": true,
+      "detail": "[[1.500032895169673,2.3333],[0.9167252200686851,1.8333],[1.041726864827169,2.0278],[0.9931262253450702,1.9861],[1.003526362188976,2.0023],[1.0000263161357388,2]]"
+    },
+    {
+      "name": "jacobi: point (1.0035,2.0023)",
+      "pass": true,
+      "detail": "[[1.500032895169673,2.3333],[0.9167252200686851,1.8333],[1.041726864827169,2.0278],[0.9931262253450702,1.9861],[1.003526362188976,2.0023],[1.0000263161357388,2]]"
+    },
+    {
+      "name": "jacobi: point (1,2)",
+      "pass": true,
+      "detail": "[[1.500032895169673,2.3333],[0.9167252200686851,1.8333],[1.041726864827169,2.0278],[0.9931262253450702,1.9861],[1.003526362188976,2.0023],[1.0000263161357388,2]]"
+    },
+    {
+      "name": "jacobi: source has true Jacobi step5, not GS point",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cg: caption above boxes",
+      "pass": true,
+      "detail": "label y=45 boxes y=85"
+    },
+    {
+      "name": "overfitting: interpolant at (1,2)",
+      "pass": true,
+      "detail": "1.9967567567567563"
+    },
+    {
+      "name": "overfitting: interpolant at (3,3)",
+      "pass": true,
+      "detail": "3.0021621621621613"
+    },
+    {
+      "name": "overfitting: interpolant at (5,4)",
+      "pass": true,
+      "detail": "4.001081081081081"
+    },
+    {
+      "name": "overfitting: interpolant at (7,5)",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "overfitting: interpolant at (9,6)",
+      "pass": true,
+      "detail": "5.998918918918919"
+    },
+    {
+      "name": "rayleigh: 7 dots",
+      "pass": true,
+      "detail": "7"
+    },
+    {
+      "name": "rayleigh: rho_0≈2",
+      "pass": true,
+      "detail": "1.9999999999999998"
+    },
+    {
+      "name": "rayleigh: rho_1≈2.8",
+      "pass": true,
+      "detail": "2.8"
+    },
+    {
+      "name": "rayleigh: rho_2≈2.97561",
+      "pass": true,
+      "detail": "2.97561"
+    },
+    {
+      "name": "rayleigh: rho_3≈2.99726",
+      "pass": true,
+      "detail": "2.99726"
+    },
+    {
+      "name": "rayleigh: rho_4≈2.999695",
+      "pass": true,
+      "detail": "2.999695"
+    },
+    {
+      "name": "rayleigh: rho_5≈2.999966",
+      "pass": true,
+      "detail": "2.999966"
+    },
+    {
+      "name": "rayleigh: rho_6≈2.999996",
+      "pass": true,
+      "detail": "2.999996"
+    },
+    {
+      "name": "gd-contours: ellipse ratio sqrt(10)",
+      "pass": true,
+      "detail": "3.1666666666666665,3.1666666666666665,3.1666666666666665,3.16008316008316"
+    },
+    {
+      "name": "gd-contours: iterate dots ≥6",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "gd-contours: iterate (1,1)",
+      "pass": true,
+      "detail": "[[1,1],[0.82,-0.7999999999999998],[0.6723999999999999,0.6399999999999997],[0.5513680000000003,-0.5119999999999997]]"
+    },
+    {
+      "name": "gd-contours: iterate (0.82,-0.8)",
+      "pass": true,
+      "detail": "[[1,1],[0.82,-0.7999999999999998],[0.6723999999999999,0.6399999999999997],[0.5513680000000003,-0.5119999999999997]]"
+    },
+    {
+      "name": "gd-contours: iterate (0.6724,0.64)",
+      "pass": true,
+      "detail": "[[1,1],[0.82,-0.7999999999999998],[0.6723999999999999,0.6399999999999997],[0.5513680000000003,-0.5119999999999997]]"
+    },
+    {
+      "name": "gd-contours: iterate (0.5514,-0.512)",
+      "pass": true,
+      "detail": "[[1,1],[0.82,-0.7999999999999998],[0.6723999999999999,0.6399999999999997],[0.5513680000000003,-0.5119999999999997]]"
+    },
+    {
+      "name": "constrained-tangent: optimum dot on line",
+      "pass": true,
+      "detail": "dist=0.19px dot=(302,129)"
+    },
+    {
+      "name": "gauss2 nodes",
+      "pass": true,
+      "detail": "0.21132486540518705,0.7886751345948129"
+    },
+    {
+      "name": "gauss3 nodes",
+      "pass": true,
+      "detail": "0.11270166537925823,0.5,0.8872983346207418"
+    },
+    {
+      "name": "monte-carlo: fraction under curve ≈ 0.747±0.09",
+      "pass": true,
+      "detail": "126/160=0.787"
+    }
+  ]
+}

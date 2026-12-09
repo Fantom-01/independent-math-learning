@@ -18,6 +18,10 @@ The PDFs are self-contained. Each has a cover, clickable contents, bookmarks, an
 | 03 | [Geometry, Graphs, and Functions](foundational-volumes/vol-03-geometry-graphs-and-functions/) | [Read / download](foundational-volumes/vol-03-geometry-graphs-and-functions/geometry-graphs-and-functions.pdf) | 112 | 350 |
 | 04 | [Logic, Proof, and Discrete Mathematics](foundational-volumes/vol-04-logic-proof-and-discrete-mathematics/) | [Read / download](foundational-volumes/vol-04-logic-proof-and-discrete-mathematics/logic-proof-and-discrete-mathematics.pdf) | 119 | 400 |
 | 05 | [Linear Algebra](foundational-volumes/vol-05-linear-algebra/) | [Read / download](foundational-volumes/vol-05-linear-algebra/linear-algebra.pdf) | 121 | 400 |
+| 06 | [Probability and Statistics](foundational-volumes/vol-06-probability-and-statistics/) | [Read / download](foundational-volumes/vol-06-probability-and-statistics/probability-and-statistics.pdf) | 110 | 400 |
+| 07 | [Calculus](foundational-volumes/vol-07-calculus/) | [Read / download](foundational-volumes/vol-07-calculus/calculus.pdf) | 130 | 400 |
+| 08 | [Abstract Algebra: Groups, Rings, and Fields](foundational-volumes/vol-08-abstract-algebra/) | [Read / download](foundational-volumes/vol-08-abstract-algebra/abstract-algebra.pdf) | 110 | 400 |
+| 09 | [Numerical Methods and Optimisation](foundational-volumes/vol-09-numerical-methods-and-optimisation/) | [Read / download](foundational-volumes/vol-09-numerical-methods-and-optimisation/numerical-methods.pdf) | 111 | 400 |
 
 A multipart exercise counts as one indexed question. See each volume's `QUALITY-CONTROL.md` for its checks and limitations.
 
@@ -25,10 +29,6 @@ A multipart exercise counts as one indexed question. See each volume's `QUALITY-
 
 | Volume | Working title |
 |---|---|
-| 06 | Probability and Statistics |
-| 07 | Calculus |
-| 08 | Abstract Algebra: Groups, Rings, and Fields |
-| 09 | Numerical Methods and Optimisation |
 | 10 | Multivariable Calculus and Differential Equations |
 | 11 | Real Analysis |
 | 12 | Advanced Linear Algebra and Geometry |
@@ -37,7 +37,7 @@ A multipart exercise counts as one indexed question. See each volume's `QUALITY-
 
 Later titles, numbering, and boundaries are provisional. This is a teaching route, not a strict prerequisite chain: some subjects can be studied in parallel, and complex arithmetic can be introduced before a full complex-analysis course.
 
-Planned books are listed here rather than represented by empty folders. Only Volumes 01–05 currently exist.
+Planned books are listed here rather than represented by empty folders. Only Volumes 01–09 currently exist.
 
 ## Exploration track
 
@@ -55,7 +55,11 @@ independent-math-learning/
 │   ├── vol-02-algebra-foundations/
 │   ├── vol-03-geometry-graphs-and-functions/
 │   ├── vol-04-logic-proof-and-discrete-mathematics/
-│   └── vol-05-linear-algebra/
+│   ├── vol-05-linear-algebra/
+│   ├── vol-06-probability-and-statistics/
+│   ├── vol-07-calculus/
+│   ├── vol-08-abstract-algebra/
+│   └── vol-09-numerical-methods-and-optimisation/
 └── exploration-volumes/
     └── README.md
 ```

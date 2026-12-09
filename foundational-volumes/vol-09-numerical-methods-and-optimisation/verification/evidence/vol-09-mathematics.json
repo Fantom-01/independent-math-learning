@@ -1,0 +1,2106 @@
+{
+  "summary": {
+    "volume": "vol-09",
+    "checks": 262,
+    "passed": 262,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "1.R2:abs",
+      "pass": true,
+      "actual": "0.0015926535897929917",
+      "expected": "0.00159",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "1.R2:rel",
+      "pass": true,
+      "actual": "0.0005069573828972128",
+      "expected": "0.000506",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "1.02",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.03:abs",
+      "pass": true,
+      "actual": "0.00021356237309522186",
+      "expected": "0.000214",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "1.03:rel",
+      "pass": true,
+      "actual": "0.00015101140222192286",
+      "expected": "0.000151",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "1.G1:ulp4",
+      "pass": true,
+      "actual": "8.881784197001252e-16",
+      "expected": "8.881784197001252e-16",
+      "note": "",
+      "tol": 1e-18
+    },
+    {
+      "name": "1.G2:direct",
+      "pass": true,
+      "actual": "5.000000055588316e-05",
+      "expected": "5.00000006e-05",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "1.G2:stable",
+      "pass": true,
+      "actual": "4.9999999874999996e-05",
+      "expected": "5e-05",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "1.04:ulps",
+      "pass": true,
+      "actual": "4.503599627370496",
+      "expected": "4.5",
+      "note": "",
+      "tol": 0.1
+    },
+    {
+      "name": "1.05",
+      "pass": true,
+      "actual": "3.0",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.06:ulp",
+      "pass": true,
+      "actual": "2.3283064365386963e-10",
+      "expected": "2.33e-10",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "1.09:digits",
+      "pass": true,
+      "actual": "15.954589770191003",
+      "expected": "15.95",
+      "note": "",
+      "tol": 0.01
+    },
+    {
+      "name": "1.12:abs-uncertainty",
+      "pass": true,
+      "actual": "1.9999999999999998e-05",
+      "expected": "2e-05",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "1.15:stable",
+      "pass": true,
+      "actual": "0.3535533905888543",
+      "expected": "0.35355",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "1.16",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.17",
+      "pass": true,
+      "actual": "1",
+      "expected": "1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.4:naive-1e-12-degraded",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.4:naive-1e-16-zero",
+      "pass": true,
+      "actual": "0.0",
+      "expected": "0.0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "1.4:stable-1e-8",
+      "pass": true,
+      "actual": "0.49999999875",
+      "expected": "0.49999999875",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "2.R2",
+      "pass": true,
+      "actual": "20",
+      "expected": "20",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.R3",
+      "pass": true,
+      "actual": "1.4999999999999998",
+      "expected": "1.5",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "2.G1",
+      "pass": true,
+      "actual": "30",
+      "expected": "30",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.01",
+      "pass": true,
+      "actual": "19",
+      "expected": "19",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.02",
+      "pass": true,
+      "actual": "0.0024299999999999994",
+      "expected": "0.00243",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "2.03",
+      "pass": true,
+      "actual": "[0.010000000000000002, 0.0001, 1e-08]",
+      "expected": "[0.01, 0.0001, 1e-08]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.06",
+      "pass": true,
+      "actual": "17",
+      "expected": "17",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.10:remaining",
+      "pass": true,
+      "actual": "9.899999999999993e-09",
+      "expected": "9.9e-09",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "2.12",
+      "pass": true,
+      "actual": "28",
+      "expected": "28",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.20:e5",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.17:error",
+      "pass": true,
+      "actual": "1e-06",
+      "expected": "1e-06",
+      "note": "",
+      "tol": 1e-18
+    },
+    {
+      "name": "2.excerpt:bisection-ok",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "2.excerpt:no-sign-change-reports-failure",
+      "pass": true,
+      "actual": "False",
+      "expected": "False",
+      "note": "printed test_bisection asserts `not ok` for x^2+1",
+      "tol": null
+    },
+    {
+      "name": "3.worked:bracket4",
+      "pass": true,
+      "actual": "(1.375, 1.4375)",
+      "expected": "(1.375, 1.4375)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.G1",
+      "pass": true,
+      "actual": "(1.25, 1.375)",
+      "expected": "(1.25, 1.375)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.02",
+      "pass": true,
+      "actual": "(2.0, 2.25)",
+      "expected": "(2.0, 2.25)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.05",
+      "pass": true,
+      "actual": "[1.0, 0.5403023058681398]",
+      "expected": "[1.0, 0.5403023058681398]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.06",
+      "pass": true,
+      "actual": "36",
+      "expected": "36",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.12:f1",
+      "pass": true,
+      "actual": "-0.2817181715409549",
+      "expected": "-0.28",
+      "note": "",
+      "tol": 0.01
+    },
+    {
+      "name": "3.12:f2",
+      "pass": true,
+      "actual": "3.3890560989306504",
+      "expected": "3.39",
+      "note": "",
+      "tol": 0.01
+    },
+    {
+      "name": "3.13:no-root-sampled",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.13:h4",
+      "pass": true,
+      "actual": "-0.6137056388801094",
+      "expected": "-0.6137",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "3.G2:contr",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.17:step",
+      "pass": true,
+      "actual": "1.2962962962962963",
+      "expected": "1.2963",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "3.18:diverges",
+      "pass": true,
+      "actual": "[3.0, 8.0, 63.0]",
+      "expected": "[3.0, 8.0, 63.0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "3.19:k10",
+      "pass": true,
+      "actual": "0.00048828125",
+      "expected": "0.00048828125",
+      "note": "",
+      "tol": 1e-18
+    },
+    {
+      "name": "3.16:identity",
+      "pass": true,
+      "actual": "0",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.G1:x2",
+      "pass": true,
+      "actual": "1.4166666666666667",
+      "expected": "1.4166667",
+      "note": "",
+      "tol": 1e-07
+    },
+    {
+      "name": "4.01",
+      "pass": true,
+      "actual": "1.5",
+      "expected": "1.5",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "4.02",
+      "pass": true,
+      "actual": "1.0",
+      "expected": "1.0",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "4.04:x2",
+      "pass": true,
+      "actual": "0.4444444444444445",
+      "expected": "0.4444444444444444",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "4.05:secant1",
+      "pass": true,
+      "actual": "1.3333333333333335",
+      "expected": "1.3333333333333333",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "4.exhibitB:2cycle",
+      "pass": true,
+      "actual": "[1.0, 0.0, 1.0, 0.0]",
+      "expected": "[1.0, 0.0, 1.0, 0.0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.exhibitA:small-deriv",
+      "pass": true,
+      "actual": "44041.93158961343",
+      "expected": "44041.93",
+      "note": "",
+      "tol": 0.05
+    },
+    {
+      "name": "4.worked:e3",
+      "pass": true,
+      "actual": "2.1239014147411694e-06",
+      "expected": "2.1e-06",
+      "note": "",
+      "tol": 2e-07
+    },
+    {
+      "name": "4.worked:e4",
+      "pass": true,
+      "actual": "1.5947243525715749e-12",
+      "expected": "1.6e-12",
+      "note": "",
+      "tol": 2e-13
+    },
+    {
+      "name": "4.quadratic:empirical-order",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=1.995204867717047",
+      "tol": null
+    },
+    {
+      "name": "4.exhibitC:halves",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.12:x1",
+      "pass": true,
+      "actual": "0.7503638678402439",
+      "expected": "0.7504",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "4.12:x2",
+      "pass": true,
+      "actual": "0.7391128909113617",
+      "expected": "0.7391",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "4.13:x1",
+      "pass": true,
+      "actual": "1.2962962962962963",
+      "expected": "1.2962962962962963",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "4.13:x2",
+      "pass": true,
+      "actual": "1.2609322247417485",
+      "expected": "1.2609",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "4.14",
+      "pass": true,
+      "actual": "2.5",
+      "expected": "2.5",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "4.17:order2-estimate",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=2.0",
+      "tol": null
+    },
+    {
+      "name": "4.20:modified",
+      "pass": true,
+      "actual": "1.0",
+      "expected": "1.0",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "4.3:secant-seq",
+      "pass": true,
+      "actual": "[1.3333333, 1.4, 1.4146341, 1.4142114]",
+      "expected": "[1.3333333, 1.4, 1.4146341, 1.4142114]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.3:falsepos-errors",
+      "pass": true,
+      "actual": "[0.0809, 0.0142, 0.0024]",
+      "expected": "[0.0809, 0.0142, 0.0024]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.excerpt:newton-converges",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "4.excerpt:newton-cycle-reports-failure",
+      "pass": true,
+      "actual": "False",
+      "expected": "False",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.R2",
+      "pass": true,
+      "actual": "0.375",
+      "expected": "0.375",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "5.G1",
+      "pass": true,
+      "actual": "10.0",
+      "expected": "10.0",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "5.G2:coef",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2.0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.G2:values",
+      "pass": true,
+      "actual": "[2.0, 3.0, 6.0]",
+      "expected": "[2.0, 3.0, 6.0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "5.worked:lag15",
+      "pass": true,
+      "actual": "3.25",
+      "expected": "3.25",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "5.worked:exp15",
+      "pass": true,
+      "actual": "4.684607408443277",
+      "expected": "4.6846",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "5.worked:trueerr",
+      "pass": true,
+      "actual": "0.20291833810521265",
+      "expected": "0.203",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "5.worked:bound",
+      "pass": true,
+      "actual": "0.46181600618316554",
+      "expected": "0.462",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "5.12",
+      "pass": true,
+      "actual": "1.4900793589779529",
+      "expected": "1.49",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "5.16:true-err",
+      "pass": true,
+      "actual": "0.08088022903976189",
+      "expected": "0.081",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "5.03:dd",
+      "pass": true,
+      "actual": "1.0",
+      "expected": "1.0",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "5.5:runge-eq-deg10",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "maxerr=1.91564 book~1.9",
+      "tol": null
+    },
+    {
+      "name": "5.5:runge-eq-deg20",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "maxerr=59.8223 book~50",
+      "tol": null
+    },
+    {
+      "name": "5.5:cheb-deg20",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "maxerr=0.0153329 book~0.015",
+      "tol": null
+    },
+    {
+      "name": "5.5:runge-eq-deg40",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "maxerr=104639 book~100000.0",
+      "tol": null
+    },
+    {
+      "name": "5.5:cheb-deg40",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "maxerr=0.000289407 book~0.0003",
+      "tol": null
+    },
+    {
+      "name": "6.worked:S05",
+      "pass": true,
+      "actual": "0.6875",
+      "expected": "0.6875",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "6.04",
+      "pass": true,
+      "actual": "0.6875",
+      "expected": "0.6875",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "6.G2:S'(1-)",
+      "pass": true,
+      "actual": "1.4999113062685865e-06",
+      "expected": "0.0",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "6.15:M1",
+      "pass": true,
+      "actual": "-12",
+      "expected": "-12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "6.16:true-err",
+      "pass": true,
+      "actual": "0.21041964352939435",
+      "expected": "0.21",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "6.16:bound",
+      "pass": true,
+      "actual": "0.33978522855738064",
+      "expected": "0.34",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "6.G1",
+      "pass": true,
+      "actual": "0.46209812037329684",
+      "expected": "0.4621",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "6.worked:quad05",
+      "pass": true,
+      "actual": "0.75",
+      "expected": "0.75",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "7.worked:fwd-h0.1",
+      "pass": true,
+      "actual": "0.14056012641483795",
+      "expected": "0.1406",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "7.worked:cen-h0.1",
+      "pass": true,
+      "actual": "0.00453273548837263",
+      "expected": "0.00453",
+      "note": "",
+      "tol": 5e-06
+    },
+    {
+      "name": "7.worked:fwd-h0.01",
+      "pass": true,
+      "actual": "0.01363682732807936",
+      "expected": "0.01364",
+      "note": "",
+      "tol": 5e-06
+    },
+    {
+      "name": "7.worked:cen-h0.01",
+      "pass": true,
+      "actual": "4.530492366905392e-05",
+      "expected": "4.5e-05",
+      "note": "",
+      "tol": 5e-07
+    },
+    {
+      "name": "7.worked:fwd-h0.001",
+      "pass": true,
+      "actual": "0.0013595940741804036",
+      "expected": "0.00136",
+      "note": "",
+      "tol": 5e-06
+    },
+    {
+      "name": "7.worked:cen-h0.001",
+      "pass": true,
+      "actual": "4.53046678838831e-07",
+      "expected": "4.5e-07",
+      "note": "",
+      "tol": 5e-07
+    },
+    {
+      "name": "7.worked:h1e-8",
+      "pass": true,
+      "actual": "-6.60275079056305e-09",
+      "expected": "-6.6e-09",
+      "note": "",
+      "tol": 3e-09
+    },
+    {
+      "name": "7.rich:D02",
+      "pass": true,
+      "actual": "2.736439985610198",
+      "expected": "2.73644",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "7.rich:D01",
+      "pass": true,
+      "actual": "2.7228145639474177",
+      "expected": "2.72281",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "7.rich:DR",
+      "pass": true,
+      "actual": "2.7182727567264906",
+      "expected": "2.71827",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "7.2nd:h0.4",
+      "pass": true,
+      "actual": "0.03643761102278731",
+      "expected": "0.0364",
+      "note": "",
+      "tol": 0.0002
+    },
+    {
+      "name": "7.2nd:h0.2",
+      "pass": true,
+      "actual": "0.009073029314077719",
+      "expected": "0.00907",
+      "note": "",
+      "tol": 0.0002
+    },
+    {
+      "name": "7.2nd:h0.1",
+      "pass": true,
+      "actual": "0.002265990070260848",
+      "expected": "0.00227",
+      "note": "",
+      "tol": 0.0002
+    },
+    {
+      "name": "7.G1",
+      "pass": true,
+      "actual": "12.010000000000009",
+      "expected": "12.01",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "7.G2",
+      "pass": true,
+      "actual": "11.999999999999966",
+      "expected": "12.0",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "7.01",
+      "pass": true,
+      "actual": "6.100000000000012",
+      "expected": "6.1",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "7.02",
+      "pass": true,
+      "actual": "6.000000000000005",
+      "expected": "6.0",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "7.05",
+      "pass": true,
+      "actual": "2.7273548577731233",
+      "expected": "2.72735",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "7.12",
+      "pass": true,
+      "actual": "1.0000333353334772",
+      "expected": "1.00003",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "7.13",
+      "pass": true,
+      "actual": "0.02",
+      "expected": "0.02",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "7.14:sin-h-over-h",
+      "pass": true,
+      "actual": "0.9983341664682815",
+      "expected": "0.9983341664682815",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "7.14:not-exact",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "7.19:h-scale",
+      "pass": true,
+      "actual": "0.010000000000000002",
+      "expected": "0.01",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "7.20:eps23",
+      "pass": true,
+      "actual": "3.666361774464529e-11",
+      "expected": "3.6e-11",
+      "note": "",
+      "tol": 5e-12
+    },
+    {
+      "name": "7.central:empirical-order-2",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=2.0037863392659117",
+      "tol": null
+    },
+    {
+      "name": "7.forward:empirical-order-1",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=1.0582456380148664",
+      "tol": null
+    },
+    {
+      "name": "7.excerpt:central",
+      "pass": true,
+      "actual": "2.718327133382714",
+      "expected": "2.718327133382714",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "7.excerpt:richardson",
+      "pass": true,
+      "actual": "2.7182727567264906",
+      "expected": "2.7182727567264906",
+      "note": "",
+      "tol": 1e-14
+    },
+    {
+      "name": "8.worked:T4err",
+      "pass": true,
+      "actual": "-0.0038400350120456617",
+      "expected": "-0.00384",
+      "note": "",
+      "tol": 2e-06
+    },
+    {
+      "name": "8.worked:S4err",
+      "pass": true,
+      "actual": "3.1246978560384164e-05",
+      "expected": "3.12e-05",
+      "note": "",
+      "tol": 2e-07
+    },
+    {
+      "name": "8.worked:T8err",
+      "pass": true,
+      "actual": "-0.0009585179667316313",
+      "expected": "-0.000959",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "8.worked:S8err",
+      "pass": true,
+      "actual": "1.9877150395641863e-06",
+      "expected": "1.99e-06",
+      "note": "",
+      "tol": 2e-08
+    },
+    {
+      "name": "8.worked:T16err",
+      "pass": true,
+      "actual": "-0.0002395360242053446",
+      "expected": "-0.00024",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "8.worked:S16err",
+      "pass": true,
+      "actual": "1.2462330334361837e-07",
+      "expected": "1.25e-07",
+      "note": "",
+      "tol": 2e-08
+    },
+    {
+      "name": "8.order:trap",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=2.0007452453592176",
+      "tol": null
+    },
+    {
+      "name": "8.halving:trap",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.order:simp",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=3.9921769375467866",
+      "tol": null
+    },
+    {
+      "name": "8.halving:simp",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.G1",
+      "pass": true,
+      "actual": "2.75",
+      "expected": "2.75",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "8.G2",
+      "pass": true,
+      "actual": "0.7468553797909873",
+      "expected": "0.74686",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "8.01",
+      "pass": true,
+      "actual": "2.0",
+      "expected": "2.0",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "8.02",
+      "pass": true,
+      "actual": "4.0",
+      "expected": "4.0",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "8.04",
+      "pass": true,
+      "actual": "2.5",
+      "expected": "2.5",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "8.06:bound",
+      "pass": true,
+      "actual": "0.0016666666666666668",
+      "expected": "0.0016666666666666668",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "8.12",
+      "pass": true,
+      "actual": "0.7429840978003812",
+      "expected": "0.7429841",
+      "note": "",
+      "tol": 1e-07
+    },
+    {
+      "name": "8.14:n",
+      "pass": true,
+      "actual": "18",
+      "expected": "18",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.17:rich",
+      "pass": true,
+      "actual": "0.7468261205274667",
+      "expected": "0.746826",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "8.20:S2",
+      "pass": true,
+      "actual": "0.20833333333333331",
+      "expected": "0.20833",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "8.20:bound",
+      "pass": true,
+      "actual": "0.008333333333333333",
+      "expected": "0.00833",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "8.15:panel-identity",
+      "pass": true,
+      "actual": "1.7188611518765928",
+      "expected": "1.7188611518765928",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "8.weights:simpson",
+      "pass": true,
+      "actual": "[1/6, 2/3, 1/6]",
+      "expected": "[1/6, 2/3, 1/6]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "8.weights:simpson-degree",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.worked:g2-exp",
+      "pass": true,
+      "actual": "1.717896378007504",
+      "expected": "1.717896",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "9.worked:g2-err",
+      "pass": true,
+      "actual": "-0.0003854504515410362",
+      "expected": "-0.00039",
+      "note": "",
+      "tol": 2e-05
+    },
+    {
+      "name": "9.worked:g3-exp",
+      "pass": true,
+      "actual": "1.7182810043725218",
+      "expected": "1.718281",
+      "note": "",
+      "tol": 1e-06
+    },
+    {
+      "name": "9.G1",
+      "pass": true,
+      "actual": "0.24999999999999997",
+      "expected": "0.25",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "9.G2",
+      "pass": true,
+      "actual": "40000",
+      "expected": "40000",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.12",
+      "pass": true,
+      "actual": "1.7182810043725218",
+      "expected": "1.718282",
+      "note": "",
+      "tol": 1e-05
+    },
+    {
+      "name": "9.14:grid",
+      "pass": true,
+      "actual": "10240000000000",
+      "expected": "10240000000000",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.20:cubic",
+      "pass": true,
+      "actual": "0.0",
+      "expected": "0.0",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "9.mc:mean",
+      "pass": true,
+      "actual": "0.7495300664049465",
+      "expected": "0.7495",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "9.mc:sd",
+      "pass": true,
+      "actual": "0.21280750538271823",
+      "expected": "0.213",
+      "note": "",
+      "tol": 0.002
+    },
+    {
+      "name": "9.mc:se",
+      "pass": true,
+      "actual": "0.06729564201879319",
+      "expected": "0.067",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "9.mc:within-1se",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.simp-sqrt",
+      "pass": true,
+      "actual": "0.6380711874576983",
+      "expected": "0.6381",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "9.16:n4",
+      "pass": true,
+      "actual": "-0.02338362042392006",
+      "expected": "-0.02338362042392006",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "9.16:n16",
+      "pass": true,
+      "actual": "-0.0030854697894384664",
+      "expected": "-0.0030854697894384664",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "9.16:n64",
+      "pass": true,
+      "actual": "-0.0003958552881596633",
+      "expected": "-0.0003958552881596633",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "9.16:order-1.5",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "p_hat=1.477660446047398",
+      "tol": null
+    },
+    {
+      "name": "9.weights:gauss2",
+      "pass": true,
+      "actual": "[1, 1]",
+      "expected": "[1, 1]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.weights:gauss2-degree",
+      "pass": true,
+      "actual": "3",
+      "expected": "3",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "9.weights:gauss3-degree",
+      "pass": true,
+      "actual": "5",
+      "expected": "5",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R1",
+      "pass": true,
+      "actual": "[Fraction(3, 1), Fraction(2, 1)]",
+      "expected": "[Fraction(3, 1), Fraction(2, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R2",
+      "pass": true,
+      "actual": "Fraction(7, 1)",
+      "expected": "Fraction(7, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R3:det",
+      "pass": true,
+      "actual": "Fraction(0, 1)",
+      "expected": "0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.R3:det-eps",
+      "pass": true,
+      "actual": "e",
+      "expected": "e",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.worked3x3",
+      "pass": true,
+      "actual": "[Fraction(1, 1), Fraction(2, 1), Fraction(3, 1)]",
+      "expected": "[Fraction(1, 1), Fraction(2, 1), Fraction(3, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G1",
+      "pass": true,
+      "actual": "[Fraction(1, 1), Fraction(3, 1)]",
+      "expected": "[Fraction(1, 1), Fraction(3, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.01",
+      "pass": true,
+      "actual": "[Fraction(11, 7), Fraction(19, 7)]",
+      "expected": "[Fraction(11, 7), Fraction(19, 7)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.02",
+      "pass": true,
+      "actual": "Fraction(4, 1)",
+      "expected": "Fraction(4, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.G2:kappa",
+      "pass": true,
+      "actual": "Fraction(1000, 1)",
+      "expected": "Fraction(1000, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.16:kappa",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "kappa=4e+08",
+      "tol": null
+    },
+    {
+      "name": "10.hilbert:kappa748",
+      "pass": true,
+      "actual": "Fraction(748, 1)",
+      "expected": "Fraction(748, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.14:digits",
+      "pass": true,
+      "actual": "13.126098402135538",
+      "expected": "13.13",
+      "note": "",
+      "tol": 0.05
+    },
+    {
+      "name": "10.19",
+      "pass": true,
+      "actual": "1e-09",
+      "expected": "1e-09",
+      "note": "",
+      "tol": 1e-18
+    },
+    {
+      "name": "10.20:kappa",
+      "pass": true,
+      "actual": "Fraction(1000000, 1)",
+      "expected": "Fraction(1000000, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.eps:pivoted-accurate",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "xp=[1.0, 1.0]",
+      "tol": null
+    },
+    {
+      "name": "10.eps:nopivot-catastrophic",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "xn=[0.0, 1.0]",
+      "tol": null
+    },
+    {
+      "name": "10.3:lu-pivots",
+      "pass": true,
+      "actual": "[Fraction(2, 1), Fraction(5, 2), Fraction(7, 5)]",
+      "expected": "[Fraction(2, 1), Fraction(5, 2), Fraction(7, 5)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "10.4worked:residual-r2",
+      "pass": true,
+      "actual": "1e-12",
+      "expected": "1e-12",
+      "note": "",
+      "tol": 1e-13
+    },
+    {
+      "name": "10.4worked:error-1e-4",
+      "pass": true,
+      "actual": "Fraction(1, 10000)",
+      "expected": "Fraction(1, 10000)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.table:J1x",
+      "pass": true,
+      "actual": "1.5",
+      "expected": "1.5",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J1y",
+      "pass": true,
+      "actual": "2.3333333333333335",
+      "expected": "2.3333",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G1x",
+      "pass": true,
+      "actual": "1.5",
+      "expected": "1.5",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G1y",
+      "pass": true,
+      "actual": "1.8333333333333333",
+      "expected": "1.8333",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J2x",
+      "pass": true,
+      "actual": "0.9166666666666666",
+      "expected": "0.9167",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J2y",
+      "pass": true,
+      "actual": "1.8333333333333333",
+      "expected": "1.8333",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G2x",
+      "pass": true,
+      "actual": "1.0416666666666667",
+      "expected": "1.0417",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G2y",
+      "pass": true,
+      "actual": "1.986111111111111",
+      "expected": "1.9861",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J3x",
+      "pass": true,
+      "actual": "1.0416666666666667",
+      "expected": "1.0417",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J3y",
+      "pass": true,
+      "actual": "2.0277777777777777",
+      "expected": "2.0278",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G3x",
+      "pass": true,
+      "actual": "1.0034722222222223",
+      "expected": "1.0035",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G3y",
+      "pass": true,
+      "actual": "1.9988425925925926",
+      "expected": "1.9988",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J4x",
+      "pass": true,
+      "actual": "0.9930555555555556",
+      "expected": "0.9931",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:J4y",
+      "pass": true,
+      "actual": "1.986111111111111",
+      "expected": "1.9861",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G4x",
+      "pass": true,
+      "actual": "1.0002893518518519",
+      "expected": "1.0003",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.table:G4y",
+      "pass": true,
+      "actual": "1.999903549382716",
+      "expected": "1.9999",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "11.G1",
+      "pass": true,
+      "actual": "1.25",
+      "expected": "1.25",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "11.15:rho",
+      "pass": true,
+      "actual": "0.28867513459481287",
+      "expected": "0.28867513459481287",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "11.divergence:grows",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "[-21.0, -21.0]",
+      "tol": null
+    },
+    {
+      "name": "11.excerpt:gs-converges",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "11.cg:grad-at-solution",
+      "pass": true,
+      "actual": "[0, 0]",
+      "expected": "[0, 0]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.R1:ATA",
+      "pass": true,
+      "actual": "[[Fraction(1, 2)]]",
+      "expected": "[[Fraction(1, 2)]]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:ATA",
+      "pass": true,
+      "actual": "[[Fraction(4, 1), Fraction(6, 1)], [Fraction(6, 1), Fraction(14, 1)]]",
+      "expected": "[[Fraction(4, 1), Fraction(6, 1)], [Fraction(6, 1), Fraction(14, 1)]]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:ATA-derived",
+      "pass": true,
+      "actual": "[[Fraction(4, 1), Fraction(6, 1)], [Fraction(6, 1), Fraction(14, 1)]]",
+      "expected": "[[Fraction(4, 1), Fraction(6, 1)], [Fraction(6, 1), Fraction(14, 1)]]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:ATb-derived",
+      "pass": true,
+      "actual": "[Fraction(9, 1), Fraction(18, 1)]",
+      "expected": "[Fraction(9, 1), Fraction(18, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:sol",
+      "pass": true,
+      "actual": "[Fraction(9, 10), Fraction(9, 10)]",
+      "expected": "[Fraction(9, 10), Fraction(9, 10)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:resid",
+      "pass": true,
+      "actual": "[Fraction(1, 10), Fraction(1, 5), Fraction(-7, 10), Fraction(2, 5)]",
+      "expected": "[Fraction(1, 10), Fraction(1, 5), Fraction(-7, 10), Fraction(2, 5)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:ss",
+      "pass": true,
+      "actual": "Fraction(7, 10)",
+      "expected": "Fraction(7, 10)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:orth1",
+      "pass": true,
+      "actual": "Fraction(0, 1)",
+      "expected": "Fraction(0, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.worked:orth2",
+      "pass": true,
+      "actual": "Fraction(0, 1)",
+      "expected": "Fraction(0, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.G1",
+      "pass": true,
+      "actual": "[Fraction(1, 6), Fraction(1, 2)]",
+      "expected": "[Fraction(1, 6), Fraction(1, 2)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "12.12",
+      "pass": true,
+      "actual": "2.0357142857142856",
+      "expected": "2.036",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "12.19:ss",
+      "pass": true,
+      "actual": "0.16666666666666669",
+      "expected": "0.16666666666666666",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "12.excerpt:fit_line",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "a=0.8999999999999999 b=0.9",
+      "tol": null
+    },
+    {
+      "name": "13.R1:eigs",
+      "pass": true,
+      "actual": "[1.00000000000000, 3.00000000000000]",
+      "expected": "[1, 3]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.worked:v1x",
+      "pass": true,
+      "actual": "0.8944271909999159",
+      "expected": "0.894",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "13.worked:v2x",
+      "pass": true,
+      "actual": "0.7808688094430304",
+      "expected": "0.781",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "13.worked:v3x",
+      "pass": true,
+      "actual": "0.7327934916262991",
+      "expected": "0.733",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "13.G1",
+      "pass": true,
+      "actual": "0.4472135954999579",
+      "expected": "0.447",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "13.16:rho1",
+      "pass": true,
+      "actual": "2.8",
+      "expected": "2.8",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "13.16:rho0-derived",
+      "pass": true,
+      "actual": "2",
+      "expected": "2",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.power40",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "13.rayleigh40",
+      "pass": true,
+      "actual": "2.9999999999999996",
+      "expected": "3.0",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "13.10:steps",
+      "pass": true,
+      "actual": "1374.6317296601653",
+      "expected": "1374",
+      "note": "",
+      "tol": 2
+    },
+    {
+      "name": "13.07:pm-lambda-oscillates",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "[0.7071067811865476, 0.7071067811865476]",
+      "tol": null
+    },
+    {
+      "name": "14.G1:x",
+      "pass": true,
+      "actual": "0.92",
+      "expected": "0.92",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "14.G1:y",
+      "pass": true,
+      "actual": "0.19999999999999996",
+      "expected": "0.2",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "14.15:x2",
+      "pass": true,
+      "actual": "0.6724000000000001",
+      "expected": "0.6724",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "14.15:y2",
+      "pass": true,
+      "actual": "0.6399999999999997",
+      "expected": "0.64",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "14.diverge:a0.11",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.19:alpha-star",
+      "pass": true,
+      "actual": "0.09090909090909091",
+      "expected": "0.09090909090909091",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "14.19:worst-factor",
+      "pass": true,
+      "actual": "0.8181818181818183",
+      "expected": "0.8181818181818182",
+      "note": "",
+      "tol": 1e-12
+    },
+    {
+      "name": "14.G2:newton",
+      "pass": true,
+      "actual": "1.1739130434782608",
+      "expected": "1.174",
+      "note": "",
+      "tol": 0.001
+    },
+    {
+      "name": "14.bounds:kappa10",
+      "pass": true,
+      "actual": "10.0",
+      "expected": "10.0",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.bounds:upper",
+      "pass": true,
+      "actual": "0.1",
+      "expected": "0.1",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "14.excerpt:converges-a04",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "[4.781132653845441e-11, 6.216540455122198e-200]",
+      "tol": null
+    },
+    {
+      "name": "14.excerpt:diverges-a011",
+      "pass": true,
+      "actual": "True",
+      "expected": "True",
+      "note": "[2.623738439825924e-22, 6858816903929060.0]",
+      "tol": null
+    },
+    {
+      "name": "15.R2:value",
+      "pass": true,
+      "actual": "8",
+      "expected": "8",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.G2",
+      "pass": true,
+      "actual": "0.75",
+      "expected": "0.75",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "15.03",
+      "pass": true,
+      "actual": "0.96",
+      "expected": "0.96",
+      "note": "",
+      "tol": 1e-15
+    },
+    {
+      "name": "15.04:feasible?",
+      "pass": true,
+      "actual": "[False, False]",
+      "expected": "[False, False]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.12:optimum-x",
+      "pass": true,
+      "actual": "50",
+      "expected": "50",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.12:optimum-value",
+      "pass": true,
+      "actual": "2500",
+      "expected": "2500",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.13",
+      "pass": true,
+      "actual": "[Fraction(3, 5), Fraction(6, 5)]",
+      "expected": "[Fraction(3, 5), Fraction(6, 5)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.13:derived",
+      "pass": true,
+      "actual": "[Fraction(3, 5), Fraction(6, 5)]",
+      "expected": "[Fraction(3, 5), Fraction(6, 5)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.LP:max",
+      "pass": true,
+      "actual": "12",
+      "expected": "12",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.14:min",
+      "pass": true,
+      "actual": "9",
+      "expected": "9",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.15:feasible+g",
+      "pass": true,
+      "actual": "[True, Fraction(0, 1)]",
+      "expected": "[True, Fraction(0, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.15:stationarity",
+      "pass": true,
+      "actual": "[Fraction(0, 1), Fraction(0, 1)]",
+      "expected": "[Fraction(0, 1), Fraction(0, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.15:dual+slack",
+      "pass": true,
+      "actual": "[True, Fraction(0, 1)]",
+      "expected": "[True, Fraction(0, 1)]",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.20:optimum",
+      "pass": true,
+      "actual": "25",
+      "expected": "25.0",
+      "note": "",
+      "tol": 1e-09
+    },
+    {
+      "name": "15.penalty:rho1",
+      "pass": true,
+      "actual": "Fraction(1, 2)",
+      "expected": "Fraction(1, 2)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.penalty:rho9",
+      "pass": true,
+      "actual": "Fraction(9, 10)",
+      "expected": "Fraction(9, 10)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "15.penalty:rho99",
+      "pass": true,
+      "actual": "Fraction(99, 100)",
+      "expected": "Fraction(99, 100)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.R2",
+      "pass": true,
+      "actual": "0.001",
+      "expected": "0.001",
+      "note": "",
+      "tol": 1e-18
+    },
+    {
+      "name": "16.03",
+      "pass": true,
+      "actual": "1e-06",
+      "expected": "1e-06",
+      "note": "",
+      "tol": 1e-18
+    },
+    {
+      "name": "16.13:richardson",
+      "pass": true,
+      "actual": "0.016666666666666666",
+      "expected": "0.0167",
+      "note": "",
+      "tol": 0.0001
+    },
+    {
+      "name": "16.18:kappa",
+      "pass": true,
+      "actual": "Fraction(1000000, 1)",
+      "expected": "Fraction(1000000, 1)",
+      "note": "",
+      "tol": null
+    },
+    {
+      "name": "16.10:digits",
+      "pass": true,
+      "actual": "4.0",
+      "expected": "4.0",
+      "note": "",
+      "tol": 1e-09
+    }
+  ]
+}

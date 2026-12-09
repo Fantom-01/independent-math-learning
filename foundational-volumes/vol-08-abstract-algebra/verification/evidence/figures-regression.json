@@ -1,0 +1,165 @@
+{
+  "summary": {
+    "checks": 31,
+    "passed": 31,
+    "failed": 0,
+    "failures": []
+  },
+  "results": [
+    {
+      "name": "equivalence: four classes",
+      "pass": true,
+      "detail": "one set, four disjoint classes covering everything|[0]|0, 4, 8, …|residue 0 mod 4|[1]|1, 5, 9, …|residue 1 mod 4|[2]|2, 6, 10, …|residue 2 mod 4|[3]|3, 7, 11, …|residue 3 mod 4|disjoint  ·  cover all  ·  each element in exactly one class"
+    },
+    {
+      "name": "equivalence: text says four",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "equivalence: residue 3 present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cayley-z4: all 16 cells correct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dihedral: A at corner",
+      "pass": true,
+      "detail": "118,49"
+    },
+    {
+      "name": "dihedral: B at corner",
+      "pass": true,
+      "detail": "282,49"
+    },
+    {
+      "name": "dihedral: C at corner",
+      "pass": true,
+      "detail": "282,213"
+    },
+    {
+      "name": "dihedral: D at corner",
+      "pass": true,
+      "detail": "118,213"
+    },
+    {
+      "name": "lattice: routed cover edges present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lattice: edge 1-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lattice: edge 3-12",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lattice: routed 4->12 segments",
+      "pass": true,
+      "detail": "[[380,140,340,178],[150,208,320,250],[320,250,490,208]]"
+    },
+    {
+      "name": "coset: H and 1+H boxes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coset: union label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quotient-map: first iso theorem text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quotient-map: false equivalence absent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "perm-cycle: 6 arrows",
+      "pass": true,
+      "detail": "6"
+    },
+    {
+      "name": "perm-cycle: one in/out per node",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "perm-cycle: 3->1",
+      "pass": true,
+      "detail": "3->1"
+    },
+    {
+      "name": "perm-cycle: 6->4",
+      "pass": true,
+      "detail": "6->4"
+    },
+    {
+      "name": "perm-cycle: 1->2, 4->5",
+      "pass": true,
+      "detail": "1->2,4->5"
+    },
+    {
+      "name": "direct-product: 12 pairs Z4xZ3",
+      "pass": true,
+      "detail": "0,0 1,0 2,0 3,0 0,1 1,1 2,1 3,1 0,2 1,2 2,2 3,2"
+    },
+    {
+      "name": "direct-product: title Z4 x Z3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "factor-tree: top->left arrow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "factor-tree: left->right arrow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "factor-tree: no top->right arrow (350,92 start)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F4: pair labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F4: omega-squared node",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hamming: 7 words labelled",
+      "pass": true,
+      "detail": "0000000,1010101,0110011,1110000,1100110,0100101,1001100"
+    },
+    {
+      "name": "hamming: all words codewords",
+      "pass": true,
+      "detail": "000;000;000;000;000;000;000"
+    },
+    {
+      "name": "hamming: min distance >= 3",
+      "pass": true,
+      "detail": "3"
+    }
+  ]
+}
